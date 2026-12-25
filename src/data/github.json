@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-07-26T13:41:35.093Z",
+  "fetchedAt": "2026-12-25T01:28:54.109Z",
   "weeks": [
     {
       "contributionDays": [
@@ -1772,7 +1772,7 @@
           "weekday": 1
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 18,
           "date": "2021-09-21",
           "weekday": 2
@@ -2136,7 +2136,7 @@
     {
       "contributionDays": [
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 25,
           "date": "2021-11-14",
           "weekday": 0
@@ -2377,7 +2377,7 @@
           "weekday": 0
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2021-12-20",
           "weekday": 1
@@ -2476,25 +2476,25 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2022-01-03",
           "weekday": 1
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 30,
           "date": "2022-01-04",
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2022-01-05",
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 26,
           "date": "2022-01-06",
           "weekday": 4
@@ -2523,19 +2523,19 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 15,
           "date": "2022-01-10",
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 17,
           "date": "2022-01-11",
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 24,
           "date": "2022-01-12",
           "weekday": 3
@@ -2553,7 +2553,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2022-01-15",
           "weekday": 6
@@ -2564,19 +2564,19 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 14,
           "date": "2022-01-16",
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2022-01-17",
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 15,
           "date": "2022-01-18",
           "weekday": 2
@@ -2588,7 +2588,7 @@
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2022-01-20",
           "weekday": 4
@@ -2617,7 +2617,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2022-01-24",
           "weekday": 1
@@ -2629,25 +2629,25 @@
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 21,
           "date": "2022-01-26",
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2022-01-27",
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2022-01-28",
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2022-01-29",
           "weekday": 6
@@ -2664,7 +2664,7 @@
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 25,
           "date": "2022-01-31",
           "weekday": 1
@@ -2694,7 +2694,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2022-02-05",
           "weekday": 6
@@ -2711,19 +2711,19 @@
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 27,
           "date": "2022-02-07",
           "weekday": 1
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 30,
           "date": "2022-02-08",
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2022-02-09",
           "weekday": 3
@@ -2735,7 +2735,7 @@
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2022-02-11",
           "weekday": 5
@@ -2764,13 +2764,13 @@
           "weekday": 1
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 34,
           "date": "2022-02-15",
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2022-02-16",
           "weekday": 3
@@ -2782,13 +2782,13 @@
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 21,
           "date": "2022-02-18",
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2022-02-19",
           "weekday": 6
@@ -2805,7 +2805,7 @@
           "weekday": 0
         },
         {
-          "color": "#216e39",
+          "color": "#40c463",
           "contributionCount": 34,
           "date": "2022-02-21",
           "weekday": 1
@@ -2817,19 +2817,19 @@
           "weekday": 2
         },
         {
-          "color": "#216e39",
+          "color": "#40c463",
           "contributionCount": 29,
           "date": "2022-02-23",
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2022-02-24",
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2022-02-25",
           "weekday": 5
@@ -2852,13 +2852,13 @@
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 26,
           "date": "2022-02-28",
           "weekday": 1
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 35,
           "date": "2022-03-01",
           "weekday": 2
@@ -2870,13 +2870,13 @@
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 14,
           "date": "2022-03-03",
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 22,
           "date": "2022-03-04",
           "weekday": 5
@@ -2899,25 +2899,25 @@
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2022-03-07",
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 27,
           "date": "2022-03-08",
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2022-03-09",
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 14,
           "date": "2022-03-10",
           "weekday": 4
@@ -2946,19 +2946,19 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2022-03-14",
           "weekday": 1
         },
         {
-          "color": "#216e39",
+          "color": "#40c463",
           "contributionCount": 30,
           "date": "2022-03-15",
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2022-03-16",
           "weekday": 3
@@ -2970,7 +2970,7 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 15,
           "date": "2022-03-18",
           "weekday": 5
@@ -3005,7 +3005,7 @@
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#216e39",
           "contributionCount": 26,
           "date": "2022-03-23",
           "weekday": 3
@@ -3040,13 +3040,13 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2022-03-28",
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2022-03-29",
           "weekday": 2
@@ -3064,13 +3064,13 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 16,
           "date": "2022-04-01",
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2022-04-02",
           "weekday": 6
@@ -3081,7 +3081,7 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2022-04-03",
           "weekday": 0
@@ -3099,7 +3099,7 @@
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2022-04-06",
           "weekday": 3
@@ -3164,7 +3164,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 15,
           "date": "2022-04-16",
           "weekday": 6
@@ -3181,19 +3181,19 @@
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 25,
           "date": "2022-04-18",
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 26,
           "date": "2022-04-19",
           "weekday": 2
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 34,
           "date": "2022-04-20",
           "weekday": 3
@@ -3205,7 +3205,7 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2022-04-22",
           "weekday": 5
@@ -3287,7 +3287,7 @@
           "weekday": 2
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 8,
           "date": "2022-05-04",
           "weekday": 3
@@ -3299,7 +3299,7 @@
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 25,
           "date": "2022-05-06",
           "weekday": 5
@@ -3322,7 +3322,7 @@
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2022-05-09",
           "weekday": 1
@@ -3352,7 +3352,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2022-05-14",
           "weekday": 6
@@ -3381,7 +3381,7 @@
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 21,
           "date": "2022-05-18",
           "weekday": 3
@@ -3393,7 +3393,7 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2022-05-20",
           "weekday": 5
@@ -3446,7 +3446,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2022-05-28",
           "weekday": 6
@@ -3481,7 +3481,7 @@
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2022-06-02",
           "weekday": 4
@@ -3493,7 +3493,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 15,
           "date": "2022-06-04",
           "weekday": 6
@@ -3510,13 +3510,13 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2022-06-06",
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2022-06-07",
           "weekday": 2
@@ -3540,7 +3540,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2022-06-11",
           "weekday": 6
@@ -3651,25 +3651,25 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2022-06-27",
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 21,
           "date": "2022-06-28",
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2022-06-29",
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 19,
           "date": "2022-06-30",
           "weekday": 4
@@ -3698,19 +3698,19 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2022-07-04",
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2022-07-05",
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2022-07-06",
           "weekday": 3
@@ -3739,7 +3739,7 @@
     {
       "contributionDays": [
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 22,
           "date": "2022-07-10",
           "weekday": 0
@@ -3751,7 +3751,7 @@
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2022-07-12",
           "weekday": 2
@@ -3769,7 +3769,7 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2022-07-15",
           "weekday": 5
@@ -3792,7 +3792,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2022-07-18",
           "weekday": 1
@@ -3839,7 +3839,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2022-07-25",
           "weekday": 1
@@ -4004,7 +4004,7 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2022-08-19",
           "weekday": 5
@@ -4033,7 +4033,7 @@
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 18,
           "date": "2022-08-23",
           "weekday": 2
@@ -4098,13 +4098,13 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2022-09-02",
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 14,
           "date": "2022-09-03",
           "weekday": 6
@@ -4121,7 +4121,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2022-09-05",
           "weekday": 1
@@ -4174,7 +4174,7 @@
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2022-09-13",
           "weekday": 2
@@ -4221,7 +4221,7 @@
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 14,
           "date": "2022-09-20",
           "weekday": 2
@@ -4233,13 +4233,13 @@
           "weekday": 3
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 9,
           "date": "2022-09-22",
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 19,
           "date": "2022-09-23",
           "weekday": 5
@@ -4292,7 +4292,7 @@
           "weekday": 5
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 24,
           "date": "2022-10-01",
           "weekday": 6
@@ -4327,13 +4327,13 @@
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 16,
           "date": "2022-10-06",
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2022-10-07",
           "weekday": 5
@@ -4350,7 +4350,7 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 15,
           "date": "2022-10-09",
           "weekday": 0
@@ -4368,25 +4368,25 @@
           "weekday": 2
         },
         {
-          "color": "#216e39",
+          "color": "#40c463",
           "contributionCount": 29,
           "date": "2022-10-12",
           "weekday": 3
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 32,
           "date": "2022-10-13",
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 18,
           "date": "2022-10-14",
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2022-10-15",
           "weekday": 6
@@ -4474,7 +4474,7 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2022-10-28",
           "weekday": 5
@@ -4497,19 +4497,19 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2022-10-31",
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 26,
           "date": "2022-11-01",
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 24,
           "date": "2022-11-02",
           "weekday": 3
@@ -4521,13 +4521,13 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2022-11-04",
           "weekday": 5
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 24,
           "date": "2022-11-05",
           "weekday": 6
@@ -4550,13 +4550,13 @@
           "weekday": 1
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 31,
           "date": "2022-11-08",
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 14,
           "date": "2022-11-09",
           "weekday": 3
@@ -4591,13 +4591,13 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2022-11-14",
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#216e39",
           "contributionCount": 27,
           "date": "2022-11-15",
           "weekday": 2
@@ -4638,7 +4638,7 @@
           "weekday": 0
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 31,
           "date": "2022-11-21",
           "weekday": 1
@@ -4650,7 +4650,7 @@
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#216e39",
           "contributionCount": 23,
           "date": "2022-11-23",
           "weekday": 3
@@ -4750,13 +4750,13 @@
           "weekday": 3
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2022-12-08",
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 19,
           "date": "2022-12-09",
           "weekday": 5
@@ -4832,7 +4832,7 @@
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 22,
           "date": "2022-12-20",
           "weekday": 2
@@ -4850,7 +4850,7 @@
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 21,
           "date": "2022-12-23",
           "weekday": 5
@@ -4867,13 +4867,13 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 15,
           "date": "2022-12-25",
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2022-12-26",
           "weekday": 1
@@ -4997,7 +4997,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2023-01-14",
           "weekday": 6
@@ -5008,7 +5008,7 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2023-01-15",
           "weekday": 0
@@ -5032,13 +5032,13 @@
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 24,
           "date": "2023-01-19",
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2023-01-20",
           "weekday": 5
@@ -5055,13 +5055,13 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2023-01-22",
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2023-01-23",
           "weekday": 1
@@ -5073,19 +5073,19 @@
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2023-01-25",
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2023-01-26",
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2023-01-27",
           "weekday": 5
@@ -5102,13 +5102,13 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2023-01-29",
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2023-01-30",
           "weekday": 1
@@ -5138,7 +5138,7 @@
           "weekday": 5
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 34,
           "date": "2023-02-04",
           "weekday": 6
@@ -5155,7 +5155,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2023-02-06",
           "weekday": 1
@@ -5173,7 +5173,7 @@
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2023-02-09",
           "weekday": 4
@@ -5202,7 +5202,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2023-02-13",
           "weekday": 1
@@ -5267,7 +5267,7 @@
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2023-02-23",
           "weekday": 4
@@ -5290,13 +5290,13 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2023-02-26",
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2023-02-27",
           "weekday": 1
@@ -5308,7 +5308,7 @@
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2023-03-01",
           "weekday": 3
@@ -5337,7 +5337,7 @@
     {
       "contributionDays": [
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 21,
           "date": "2023-03-05",
           "weekday": 0
@@ -5355,7 +5355,7 @@
           "weekday": 2
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 8,
           "date": "2023-03-08",
           "weekday": 3
@@ -5449,7 +5449,7 @@
           "weekday": 2
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 9,
           "date": "2023-03-22",
           "weekday": 3
@@ -5490,7 +5490,7 @@
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2023-03-28",
           "weekday": 2
@@ -5514,7 +5514,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2023-04-01",
           "weekday": 6
@@ -5590,7 +5590,7 @@
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2023-04-12",
           "weekday": 3
@@ -5608,7 +5608,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2023-04-15",
           "weekday": 6
@@ -5637,7 +5637,7 @@
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2023-04-19",
           "weekday": 3
@@ -5649,13 +5649,13 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2023-04-21",
           "weekday": 5
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2023-04-22",
           "weekday": 6
@@ -5696,7 +5696,7 @@
           "weekday": 4
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 9,
           "date": "2023-04-28",
           "weekday": 5
@@ -5719,7 +5719,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 19,
           "date": "2023-05-01",
           "weekday": 1
@@ -5778,7 +5778,7 @@
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2023-05-10",
           "weekday": 3
@@ -5831,7 +5831,7 @@
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2023-05-18",
           "weekday": 4
@@ -5866,7 +5866,7 @@
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2023-05-23",
           "weekday": 2
@@ -5884,7 +5884,7 @@
           "weekday": 4
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 5,
           "date": "2023-05-26",
           "weekday": 5
@@ -6025,7 +6025,7 @@
           "weekday": 4
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 5,
           "date": "2023-06-16",
           "weekday": 5
@@ -6060,7 +6060,7 @@
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 14,
           "date": "2023-06-21",
           "weekday": 3
@@ -6095,7 +6095,7 @@
           "weekday": 0
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 7,
           "date": "2023-06-26",
           "weekday": 1
@@ -6119,7 +6119,7 @@
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 22,
           "date": "2023-06-30",
           "weekday": 5
@@ -6160,7 +6160,7 @@
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2023-07-06",
           "weekday": 4
@@ -6189,7 +6189,7 @@
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#216e39",
           "contributionCount": 20,
           "date": "2023-07-10",
           "weekday": 1
@@ -6283,31 +6283,31 @@
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2023-07-24",
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2023-07-25",
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 24,
           "date": "2023-07-26",
           "weekday": 3
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 31,
           "date": "2023-07-27",
           "weekday": 4
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 9,
           "date": "2023-07-28",
           "weekday": 5
@@ -6354,13 +6354,13 @@
           "weekday": 4
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 9,
           "date": "2023-08-04",
           "weekday": 5
         },
         {
-          "color": "#30a14e",
+          "color": "#216e39",
           "contributionCount": 27,
           "date": "2023-08-05",
           "weekday": 6
@@ -6377,7 +6377,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 19,
           "date": "2023-08-07",
           "weekday": 1
@@ -6465,19 +6465,19 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 18,
           "date": "2023-08-20",
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#216e39",
           "contributionCount": 25,
           "date": "2023-08-21",
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#216e39",
           "contributionCount": 27,
           "date": "2023-08-22",
           "weekday": 2
@@ -6495,7 +6495,7 @@
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 24,
           "date": "2023-08-25",
           "weekday": 5
@@ -6624,25 +6624,25 @@
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#216e39",
           "contributionCount": 28,
           "date": "2023-09-13",
           "weekday": 3
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 31,
           "date": "2023-09-14",
           "weekday": 4
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 38,
           "date": "2023-09-15",
           "weekday": 5
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 25,
           "date": "2023-09-16",
           "weekday": 6
@@ -6659,7 +6659,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 18,
           "date": "2023-09-18",
           "weekday": 1
@@ -6677,7 +6677,7 @@
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#216e39",
           "contributionCount": 20,
           "date": "2023-09-21",
           "weekday": 4
@@ -6736,7 +6736,7 @@
           "weekday": 5
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 9,
           "date": "2023-09-30",
           "weekday": 6
@@ -6783,7 +6783,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2023-10-07",
           "weekday": 6
@@ -6894,7 +6894,7 @@
           "weekday": 0
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2023-10-23",
           "weekday": 1
@@ -7088,13 +7088,13 @@
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2023-11-21",
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 19,
           "date": "2023-11-22",
           "weekday": 3
@@ -7147,7 +7147,7 @@
           "weekday": 3
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2023-11-30",
           "weekday": 4
@@ -7206,7 +7206,7 @@
           "weekday": 5
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 5,
           "date": "2023-12-09",
           "weekday": 6
@@ -7217,7 +7217,7 @@
     {
       "contributionDays": [
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2023-12-10",
           "weekday": 0
@@ -7229,31 +7229,31 @@
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 11,
           "date": "2023-12-12",
           "weekday": 2
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2023-12-13",
           "weekday": 3
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2023-12-14",
           "weekday": 4
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 2,
           "date": "2023-12-15",
           "weekday": 5
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2023-12-16",
           "weekday": 6
@@ -7270,31 +7270,31 @@
           "weekday": 0
         },
         {
-          "color": "#9be9a8",
+          "color": "#30a14e",
           "contributionCount": 5,
           "date": "2023-12-18",
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#216e39",
           "contributionCount": 19,
           "date": "2023-12-19",
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#216e39",
           "contributionCount": 10,
           "date": "2023-12-20",
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 10,
           "date": "2023-12-21",
           "weekday": 4
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 6,
           "date": "2023-12-22",
           "weekday": 5
@@ -7422,13 +7422,13 @@
           "weekday": 1
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 9,
           "date": "2024-01-09",
           "weekday": 2
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 9,
           "date": "2024-01-10",
           "weekday": 3
@@ -7440,7 +7440,7 @@
           "weekday": 4
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 9,
           "date": "2024-01-12",
           "weekday": 5
@@ -7493,7 +7493,7 @@
           "weekday": 5
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 10,
           "date": "2024-01-20",
           "weekday": 6
@@ -7510,13 +7510,13 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 20,
           "date": "2024-01-22",
           "weekday": 1
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 10,
           "date": "2024-01-23",
           "weekday": 2
@@ -7581,13 +7581,13 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2024-02-02",
           "weekday": 5
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 22,
           "date": "2024-02-03",
           "weekday": 6
@@ -7704,7 +7704,7 @@
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 25,
           "date": "2024-02-20",
           "weekday": 2
@@ -7716,7 +7716,7 @@
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2024-02-22",
           "weekday": 4
@@ -7769,7 +7769,7 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2024-03-01",
           "weekday": 5
@@ -7810,7 +7810,7 @@
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 20,
           "date": "2024-03-07",
           "weekday": 4
@@ -7916,7 +7916,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2024-03-23",
           "weekday": 6
@@ -7945,13 +7945,13 @@
           "weekday": 2
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2024-03-27",
           "weekday": 3
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2024-03-28",
           "weekday": 4
@@ -7986,7 +7986,7 @@
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 14,
           "date": "2024-04-02",
           "weekday": 2
@@ -8057,7 +8057,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2024-04-13",
           "weekday": 6
@@ -8080,7 +8080,7 @@
           "weekday": 1
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 8,
           "date": "2024-04-16",
           "weekday": 2
@@ -8092,13 +8092,13 @@
           "weekday": 3
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 1,
           "date": "2024-04-18",
           "weekday": 4
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 9,
           "date": "2024-04-19",
           "weekday": 5
@@ -8139,13 +8139,13 @@
           "weekday": 3
         },
         {
-          "color": "#ebedf0",
+          "color": "#40c463",
           "contributionCount": 0,
           "date": "2024-04-25",
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#216e39",
           "contributionCount": 14,
           "date": "2024-04-26",
           "weekday": 5
@@ -8168,7 +8168,7 @@
           "weekday": 0
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2024-04-29",
           "weekday": 1
@@ -8333,7 +8333,7 @@
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2024-05-24",
           "weekday": 5
@@ -8356,7 +8356,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2024-05-27",
           "weekday": 1
@@ -8415,13 +8415,13 @@
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 14,
           "date": "2024-06-05",
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2024-06-06",
           "weekday": 4
@@ -8462,13 +8462,13 @@
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2024-06-12",
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 15,
           "date": "2024-06-13",
           "weekday": 4
@@ -8509,7 +8509,7 @@
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 14,
           "date": "2024-06-19",
           "weekday": 3
@@ -8550,7 +8550,7 @@
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2024-06-25",
           "weekday": 2
@@ -8644,19 +8644,19 @@
           "weekday": 1
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 40,
           "date": "2024-07-09",
           "weekday": 2
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 38,
           "date": "2024-07-10",
           "weekday": 3
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 33,
           "date": "2024-07-11",
           "weekday": 4
@@ -8744,7 +8744,7 @@
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2024-07-24",
           "weekday": 3
@@ -8762,7 +8762,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2024-07-27",
           "weekday": 6
@@ -8803,7 +8803,7 @@
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 24,
           "date": "2024-08-02",
           "weekday": 5
@@ -8873,13 +8873,13 @@
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#216e39",
           "contributionCount": 29,
           "date": "2024-08-12",
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#216e39",
           "contributionCount": 29,
           "date": "2024-08-13",
           "weekday": 2
@@ -8897,7 +8897,7 @@
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 22,
           "date": "2024-08-16",
           "weekday": 5
@@ -9055,7 +9055,7 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2024-09-08",
           "weekday": 0
@@ -9220,13 +9220,13 @@
           "weekday": 3
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 5,
           "date": "2024-10-03",
           "weekday": 4
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 5,
           "date": "2024-10-04",
           "weekday": 5
@@ -9243,7 +9243,7 @@
     {
       "contributionDays": [
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2024-10-06",
           "weekday": 0
@@ -9296,7 +9296,7 @@
           "weekday": 0
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 3,
           "date": "2024-10-14",
           "weekday": 1
@@ -9308,7 +9308,7 @@
           "weekday": 2
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2024-10-16",
           "weekday": 3
@@ -9367,7 +9367,7 @@
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 22,
           "date": "2024-10-25",
           "weekday": 5
@@ -9384,7 +9384,7 @@
     {
       "contributionDays": [
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 34,
           "date": "2024-10-27",
           "weekday": 0
@@ -9537,13 +9537,13 @@
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2024-11-19",
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#216e39",
           "contributionCount": 26,
           "date": "2024-11-20",
           "weekday": 3
@@ -9637,13 +9637,13 @@
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 27,
           "date": "2024-12-04",
           "weekday": 3
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 33,
           "date": "2024-12-05",
           "weekday": 4
@@ -9690,7 +9690,7 @@
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 21,
           "date": "2024-12-12",
           "weekday": 4
@@ -9719,7 +9719,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 14,
           "date": "2024-12-16",
           "weekday": 1
@@ -9848,7 +9848,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 16,
           "date": "2025-01-04",
           "weekday": 6
@@ -9871,7 +9871,7 @@
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2025-01-07",
           "weekday": 2
@@ -9889,7 +9889,7 @@
           "weekday": 4
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 34,
           "date": "2025-01-10",
           "weekday": 5
@@ -9965,7 +9965,7 @@
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2025-01-21",
           "weekday": 2
@@ -10053,7 +10053,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 21,
           "date": "2025-02-03",
           "weekday": 1
@@ -10065,13 +10065,13 @@
           "weekday": 2
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 11,
           "date": "2025-02-05",
           "weekday": 3
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 8,
           "date": "2025-02-06",
           "weekday": 4
@@ -10083,7 +10083,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2025-02-08",
           "weekday": 6
@@ -10124,13 +10124,13 @@
           "weekday": 4
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 11,
           "date": "2025-02-14",
           "weekday": 5
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 25,
           "date": "2025-02-15",
           "weekday": 6
@@ -10141,13 +10141,13 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 13,
           "date": "2025-02-16",
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2025-02-17",
           "weekday": 1
@@ -10165,7 +10165,7 @@
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 17,
           "date": "2025-02-20",
           "weekday": 4
@@ -10200,7 +10200,7 @@
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 22,
           "date": "2025-02-25",
           "weekday": 2
@@ -10212,7 +10212,7 @@
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2025-02-27",
           "weekday": 4
@@ -10241,7 +10241,7 @@
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2025-03-03",
           "weekday": 1
@@ -10312,7 +10312,7 @@
           "weekday": 4
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 8,
           "date": "2025-03-14",
           "weekday": 5
@@ -10376,7 +10376,7 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2025-03-23",
           "weekday": 0
@@ -10388,7 +10388,7 @@
           "weekday": 1
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 37,
           "date": "2025-03-25",
           "weekday": 2
@@ -10482,7 +10482,7 @@
           "weekday": 1
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 10,
           "date": "2025-04-08",
           "weekday": 2
@@ -10523,7 +10523,7 @@
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 24,
           "date": "2025-04-14",
           "weekday": 1
@@ -10582,7 +10582,7 @@
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 14,
           "date": "2025-04-23",
           "weekday": 3
@@ -10629,7 +10629,7 @@
           "weekday": 2
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 3,
           "date": "2025-04-30",
           "weekday": 3
@@ -10670,7 +10670,7 @@
           "weekday": 1
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 9,
           "date": "2025-05-06",
           "weekday": 2
@@ -10694,7 +10694,7 @@
           "weekday": 5
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2025-05-10",
           "weekday": 6
@@ -10705,13 +10705,13 @@
     {
       "contributionDays": [
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2025-05-11",
           "weekday": 0
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 4,
           "date": "2025-05-12",
           "weekday": 1
@@ -10735,7 +10735,7 @@
           "weekday": 4
         },
         {
-          "color": "#ebedf0",
+          "color": "#40c463",
           "contributionCount": 0,
           "date": "2025-05-16",
           "weekday": 5
@@ -10823,7 +10823,7 @@
           "weekday": 3
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2025-05-29",
           "weekday": 4
@@ -10852,7 +10852,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 22,
           "date": "2025-06-02",
           "weekday": 1
@@ -10899,19 +10899,19 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 22,
           "date": "2025-06-09",
           "weekday": 1
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2025-06-10",
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 19,
           "date": "2025-06-11",
           "weekday": 3
@@ -10958,7 +10958,7 @@
           "weekday": 2
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 42,
           "date": "2025-06-18",
           "weekday": 3
@@ -11005,7 +11005,7 @@
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 22,
           "date": "2025-06-25",
           "weekday": 3
@@ -11046,13 +11046,13 @@
           "weekday": 1
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 11,
           "date": "2025-07-01",
           "weekday": 2
         },
         {
-          "color": "#ebedf0",
+          "color": "#40c463",
           "contributionCount": 0,
           "date": "2025-07-02",
           "weekday": 3
@@ -11111,7 +11111,7 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 21,
           "date": "2025-07-11",
           "weekday": 5
@@ -11199,7 +11199,7 @@
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 26,
           "date": "2025-07-24",
           "weekday": 4
@@ -11299,7 +11299,7 @@
           "weekday": 4
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 8,
           "date": "2025-08-08",
           "weekday": 5
@@ -11316,19 +11316,19 @@
     {
       "contributionDays": [
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2025-08-10",
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2025-08-11",
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#216e39",
           "contributionCount": 29,
           "date": "2025-08-12",
           "weekday": 2
@@ -11352,7 +11352,7 @@
           "weekday": 5
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 10,
           "date": "2025-08-16",
           "weekday": 6
@@ -11369,7 +11369,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 12,
           "date": "2025-08-18",
           "weekday": 1
@@ -11381,25 +11381,25 @@
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 18,
           "date": "2025-08-20",
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 21,
           "date": "2025-08-21",
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 18,
           "date": "2025-08-22",
           "weekday": 5
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2025-08-23",
           "weekday": 6
@@ -11422,7 +11422,7 @@
           "weekday": 1
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 34,
           "date": "2025-08-26",
           "weekday": 2
@@ -11487,7 +11487,7 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 22,
           "date": "2025-09-05",
           "weekday": 5
@@ -11581,7 +11581,7 @@
           "weekday": 4
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2025-09-19",
           "weekday": 5
@@ -11598,7 +11598,7 @@
     {
       "contributionDays": [
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2025-09-21",
           "weekday": 0
@@ -11698,7 +11698,7 @@
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2025-10-06",
           "weekday": 1
@@ -11886,7 +11886,7 @@
           "weekday": 0
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2025-11-03",
           "weekday": 1
@@ -11898,13 +11898,13 @@
           "weekday": 2
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 10,
           "date": "2025-11-05",
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#216e39",
           "contributionCount": 31,
           "date": "2025-11-06",
           "weekday": 4
@@ -11927,25 +11927,25 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 18,
           "date": "2025-11-09",
           "weekday": 0
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 35,
           "date": "2025-11-10",
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2025-11-11",
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 14,
           "date": "2025-11-12",
           "weekday": 3
@@ -11974,7 +11974,7 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2025-11-16",
           "weekday": 0
@@ -12074,7 +12074,7 @@
           "weekday": 0
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2025-12-01",
           "weekday": 1
@@ -12174,7 +12174,7 @@
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#30a14e",
           "contributionCount": 21,
           "date": "2025-12-16",
           "weekday": 2
@@ -12198,7 +12198,7 @@
           "weekday": 5
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2025-12-20",
           "weekday": 6
@@ -12221,7 +12221,7 @@
           "weekday": 1
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 3,
           "date": "2025-12-23",
           "weekday": 2
@@ -12256,7 +12256,7 @@
     {
       "contributionDays": [
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2025-12-28",
           "weekday": 0
@@ -12274,7 +12274,7 @@
           "weekday": 2
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 9,
           "date": "2025-12-31",
           "weekday": 3
@@ -12338,13 +12338,13 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 9,
           "date": "2026-01-09",
           "weekday": 5
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2026-01-10",
           "weekday": 6
@@ -12402,7 +12402,7 @@
     {
       "contributionDays": [
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2026-01-18",
           "weekday": 0
@@ -12414,13 +12414,13 @@
           "weekday": 1
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2026-01-20",
           "weekday": 2
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2026-01-21",
           "weekday": 3
@@ -12473,7 +12473,7 @@
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 19,
           "date": "2026-01-29",
           "weekday": 4
@@ -12485,7 +12485,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 14,
           "date": "2026-01-31",
           "weekday": 6
@@ -12520,19 +12520,19 @@
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2026-02-05",
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2026-02-06",
           "weekday": 5
         },
         {
-          "color": "#30a14e",
+          "color": "#9be9a8",
           "contributionCount": 22,
           "date": "2026-02-07",
           "weekday": 6
@@ -12543,7 +12543,7 @@
     {
       "contributionDays": [
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 22,
           "date": "2026-02-08",
           "weekday": 0
@@ -12573,13 +12573,13 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2026-02-13",
           "weekday": 5
         },
         {
-          "color": "#30a14e",
+          "color": "#9be9a8",
           "contributionCount": 23,
           "date": "2026-02-14",
           "weekday": 6
@@ -12602,7 +12602,7 @@
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 18,
           "date": "2026-02-17",
           "weekday": 2
@@ -12620,13 +12620,13 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2026-02-20",
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2026-02-21",
           "weekday": 6
@@ -12673,7 +12673,7 @@
           "weekday": 5
         },
         {
-          "color": "#30a14e",
+          "color": "#9be9a8",
           "contributionCount": 23,
           "date": "2026-02-28",
           "weekday": 6
@@ -12684,43 +12684,43 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 12,
           "date": "2026-03-01",
           "weekday": 0
         },
         {
-          "color": "#216e39",
+          "color": "#40c463",
           "contributionCount": 35,
           "date": "2026-03-02",
           "weekday": 1
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2026-03-03",
           "weekday": 2
         },
         {
-          "color": "#216e39",
+          "color": "#40c463",
           "contributionCount": 33,
           "date": "2026-03-04",
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2026-03-05",
           "weekday": 4
         },
         {
-          "color": "#216e39",
+          "color": "#40c463",
           "contributionCount": 28,
           "date": "2026-03-06",
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 9,
           "date": "2026-03-07",
           "weekday": 6
@@ -12731,13 +12731,13 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 14,
           "date": "2026-03-08",
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 15,
           "date": "2026-03-09",
           "weekday": 1
@@ -12749,7 +12749,7 @@
           "weekday": 2
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2026-03-11",
           "weekday": 3
@@ -12761,7 +12761,7 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 9,
           "date": "2026-03-13",
           "weekday": 5
@@ -12778,7 +12778,7 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 9,
           "date": "2026-03-15",
           "weekday": 0
@@ -12802,7 +12802,7 @@
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2026-03-19",
           "weekday": 4
@@ -12814,7 +12814,7 @@
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 9,
           "date": "2026-03-21",
           "weekday": 6
@@ -12825,7 +12825,7 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2026-03-22",
           "weekday": 0
@@ -12837,31 +12837,31 @@
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 22,
           "date": "2026-03-24",
           "weekday": 2
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2026-03-25",
           "weekday": 3
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2026-03-26",
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 21,
           "date": "2026-03-27",
           "weekday": 5
         },
         {
-          "color": "#216e39",
+          "color": "#40c463",
           "contributionCount": 32,
           "date": "2026-03-28",
           "weekday": 6
@@ -12872,7 +12872,7 @@
     {
       "contributionDays": [
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2026-03-29",
           "weekday": 0
@@ -12890,25 +12890,25 @@
           "weekday": 2
         },
         {
-          "color": "#216e39",
+          "color": "#40c463",
           "contributionCount": 28,
           "date": "2026-04-01",
           "weekday": 3
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 23,
           "date": "2026-04-02",
           "weekday": 4
         },
         {
-          "color": "#216e39",
+          "color": "#40c463",
           "contributionCount": 27,
           "date": "2026-04-03",
           "weekday": 5
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 17,
           "date": "2026-04-04",
           "weekday": 6
@@ -12919,7 +12919,7 @@
     {
       "contributionDays": [
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 16,
           "date": "2026-04-05",
           "weekday": 0
@@ -12966,13 +12966,13 @@
     {
       "contributionDays": [
         {
-          "color": "#30a14e",
+          "color": "#9be9a8",
           "contributionCount": 18,
           "date": "2026-04-12",
           "weekday": 0
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 9,
           "date": "2026-04-13",
           "weekday": 1
@@ -12996,13 +12996,13 @@
           "weekday": 4
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 20,
           "date": "2026-04-17",
           "weekday": 5
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2026-04-18",
           "weekday": 6
@@ -13019,7 +13019,7 @@
           "weekday": 0
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 6,
           "date": "2026-04-20",
           "weekday": 1
@@ -13037,7 +13037,7 @@
           "weekday": 3
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 4,
           "date": "2026-04-23",
           "weekday": 4
@@ -13049,7 +13049,7 @@
           "weekday": 5
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2026-04-25",
           "weekday": 6
@@ -13060,7 +13060,7 @@
     {
       "contributionDays": [
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2026-04-26",
           "weekday": 0
@@ -13113,25 +13113,25 @@
           "weekday": 0
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 34,
           "date": "2026-05-04",
           "weekday": 1
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 6,
           "date": "2026-05-05",
           "weekday": 2
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 4,
           "date": "2026-05-06",
           "weekday": 3
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 2,
           "date": "2026-05-07",
           "weekday": 4
@@ -13160,13 +13160,13 @@
           "weekday": 0
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 18,
           "date": "2026-05-11",
           "weekday": 1
         },
         {
-          "color": "#30a14e",
+          "color": "#40c463",
           "contributionCount": 18,
           "date": "2026-05-12",
           "weekday": 2
@@ -13178,7 +13178,7 @@
           "weekday": 3
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 40,
           "date": "2026-05-14",
           "weekday": 4
@@ -13231,7 +13231,7 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 11,
           "date": "2026-05-22",
           "weekday": 5
@@ -13278,13 +13278,13 @@
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 10,
           "date": "2026-05-29",
           "weekday": 5
         },
         {
-          "color": "#216e39",
+          "color": "#30a14e",
           "contributionCount": 31,
           "date": "2026-05-30",
           "weekday": 6
@@ -13295,13 +13295,13 @@
     {
       "contributionDays": [
         {
-          "color": "#30a14e",
+          "color": "#9be9a8",
           "contributionCount": 20,
           "date": "2026-05-31",
           "weekday": 0
         },
         {
-          "color": "#216e39",
+          "color": "#40c463",
           "contributionCount": 33,
           "date": "2026-06-01",
           "weekday": 1
@@ -13313,13 +13313,13 @@
           "weekday": 2
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 7,
           "date": "2026-06-03",
           "weekday": 3
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 5,
           "date": "2026-06-04",
           "weekday": 4
@@ -13407,7 +13407,7 @@
           "weekday": 2
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2026-06-17",
           "weekday": 3
@@ -13467,13 +13467,13 @@
         },
         {
           "color": "#9be9a8",
-          "contributionCount": 2,
+          "contributionCount": 1,
           "date": "2026-06-26",
           "weekday": 5
         },
         {
           "color": "#9be9a8",
-          "contributionCount": 1,
+          "contributionCount": 0,
           "date": "2026-06-27",
           "weekday": 6
         }
@@ -13496,7 +13496,7 @@
         },
         {
           "color": "#40c463",
-          "contributionCount": 10,
+          "contributionCount": 12,
           "date": "2026-06-30",
           "weekday": 2
         },
@@ -13555,12 +13555,12 @@
         },
         {
           "color": "#40c463",
-          "contributionCount": 12,
+          "contributionCount": 14,
           "date": "2026-07-09",
           "weekday": 4
         },
         {
-          "color": "#40c463",
+          "color": "#9be9a8",
           "contributionCount": 9,
           "date": "2026-07-10",
           "weekday": 5
@@ -13584,24 +13584,24 @@
         },
         {
           "color": "#216e39",
-          "contributionCount": 64,
+          "contributionCount": 72,
           "date": "2026-07-13",
           "weekday": 1
         },
         {
-          "color": "#9be9a8",
-          "contributionCount": 8,
+          "color": "#40c463",
+          "contributionCount": 10,
           "date": "2026-07-14",
           "weekday": 2
         },
         {
           "color": "#9be9a8",
-          "contributionCount": 3,
+          "contributionCount": 2,
           "date": "2026-07-15",
           "weekday": 3
         },
         {
-          "color": "#ebedf0",
+          "color": "#9be9a8",
           "contributionCount": 0,
           "date": "2026-07-16",
           "weekday": 4
@@ -13630,13 +13630,13 @@
           "weekday": 0
         },
         {
-          "color": "#ebedf0",
+          "color": "#30a14e",
           "contributionCount": 0,
           "date": "2026-07-20",
           "weekday": 1
         },
         {
-          "color": "#9be9a8",
+          "color": "#40c463",
           "contributionCount": 6,
           "date": "2026-07-21",
           "weekday": 2
@@ -13648,8 +13648,8 @@
           "weekday": 3
         },
         {
-          "color": "#9be9a8",
-          "contributionCount": 4,
+          "color": "#40c463",
+          "contributionCount": 13,
           "date": "2026-07-23",
           "weekday": 4
         },
@@ -13672,12 +13672,1029 @@
       "contributionDays": [
         {
           "color": "#9be9a8",
-          "contributionCount": 3,
+          "contributionCount": 4,
           "date": "2026-07-26",
           "weekday": 0
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 4,
+          "date": "2026-07-27",
+          "weekday": 1
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 7,
+          "date": "2026-07-28",
+          "weekday": 2
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 25,
+          "date": "2026-07-29",
+          "weekday": 3
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 30,
+          "date": "2026-07-30",
+          "weekday": 4
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 25,
+          "date": "2026-07-31",
+          "weekday": 5
+        },
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-08-01",
+          "weekday": 6
         }
       ],
       "firstDay": "2026-07-26"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-08-02",
+          "weekday": 0
+        },
+        {
+          "color": "#216e39",
+          "contributionCount": 53,
+          "date": "2026-08-03",
+          "weekday": 1
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 12,
+          "date": "2026-08-04",
+          "weekday": 2
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 2,
+          "date": "2026-08-05",
+          "weekday": 3
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 7,
+          "date": "2026-08-06",
+          "weekday": 4
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 5,
+          "date": "2026-08-07",
+          "weekday": 5
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 5,
+          "date": "2026-08-08",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-08-02"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#9be9a8",
+          "contributionCount": 5,
+          "date": "2026-08-09",
+          "weekday": 0
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 6,
+          "date": "2026-08-10",
+          "weekday": 1
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 9,
+          "date": "2026-08-11",
+          "weekday": 2
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 13,
+          "date": "2026-08-12",
+          "weekday": 3
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 51,
+          "date": "2026-08-13",
+          "weekday": 4
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 19,
+          "date": "2026-08-14",
+          "weekday": 5
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 10,
+          "date": "2026-08-15",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-08-09"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-08-16",
+          "weekday": 0
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 15,
+          "date": "2026-08-17",
+          "weekday": 1
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 48,
+          "date": "2026-08-18",
+          "weekday": 2
+        },
+        {
+          "color": "#216e39",
+          "contributionCount": 113,
+          "date": "2026-08-19",
+          "weekday": 3
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 14,
+          "date": "2026-08-20",
+          "weekday": 4
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 2,
+          "date": "2026-08-21",
+          "weekday": 5
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 0,
+          "date": "2026-08-22",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-08-16"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#9be9a8",
+          "contributionCount": 0,
+          "date": "2026-08-23",
+          "weekday": 0
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 23,
+          "date": "2026-08-24",
+          "weekday": 1
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 18,
+          "date": "2026-08-25",
+          "weekday": 2
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 11,
+          "date": "2026-08-26",
+          "weekday": 3
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 33,
+          "date": "2026-08-27",
+          "weekday": 4
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 4,
+          "date": "2026-08-28",
+          "weekday": 5
+        },
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-08-29",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-08-23"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#9be9a8",
+          "contributionCount": 1,
+          "date": "2026-08-30",
+          "weekday": 0
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 0,
+          "date": "2026-08-31",
+          "weekday": 1
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 2,
+          "date": "2026-09-01",
+          "weekday": 2
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 11,
+          "date": "2026-09-02",
+          "weekday": 3
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 5,
+          "date": "2026-09-03",
+          "weekday": 4
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 3,
+          "date": "2026-09-04",
+          "weekday": 5
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 2,
+          "date": "2026-09-05",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-08-30"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#9be9a8",
+          "contributionCount": 7,
+          "date": "2026-09-06",
+          "weekday": 0
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 17,
+          "date": "2026-09-07",
+          "weekday": 1
+        },
+        {
+          "color": "#216e39",
+          "contributionCount": 33,
+          "date": "2026-09-08",
+          "weekday": 2
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 19,
+          "date": "2026-09-09",
+          "weekday": 3
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 10,
+          "date": "2026-09-10",
+          "weekday": 4
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 32,
+          "date": "2026-09-11",
+          "weekday": 5
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 33,
+          "date": "2026-09-12",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-09-06"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-09-13",
+          "weekday": 0
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 20,
+          "date": "2026-09-14",
+          "weekday": 1
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 34,
+          "date": "2026-09-15",
+          "weekday": 2
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 14,
+          "date": "2026-09-16",
+          "weekday": 3
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 10,
+          "date": "2026-09-17",
+          "weekday": 4
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 23,
+          "date": "2026-09-18",
+          "weekday": 5
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 35,
+          "date": "2026-09-19",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-09-13"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#9be9a8",
+          "contributionCount": 13,
+          "date": "2026-09-20",
+          "weekday": 0
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 29,
+          "date": "2026-09-21",
+          "weekday": 1
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 21,
+          "date": "2026-09-22",
+          "weekday": 2
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 26,
+          "date": "2026-09-23",
+          "weekday": 3
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 22,
+          "date": "2026-09-24",
+          "weekday": 4
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 29,
+          "date": "2026-09-25",
+          "weekday": 5
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 26,
+          "date": "2026-09-26",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-09-20"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#40c463",
+          "contributionCount": 47,
+          "date": "2026-09-27",
+          "weekday": 0
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 24,
+          "date": "2026-09-28",
+          "weekday": 1
+        },
+        {
+          "color": "#216e39",
+          "contributionCount": 94,
+          "date": "2026-09-29",
+          "weekday": 2
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 13,
+          "date": "2026-09-30",
+          "weekday": 3
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 29,
+          "date": "2026-10-01",
+          "weekday": 4
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 34,
+          "date": "2026-10-02",
+          "weekday": 5
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 13,
+          "date": "2026-10-03",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-09-27"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-10-04",
+          "weekday": 0
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 12,
+          "date": "2026-10-05",
+          "weekday": 1
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 40,
+          "date": "2026-10-06",
+          "weekday": 2
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 11,
+          "date": "2026-10-07",
+          "weekday": 3
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 3,
+          "date": "2026-10-08",
+          "weekday": 4
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 11,
+          "date": "2026-10-09",
+          "weekday": 5
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 3,
+          "date": "2026-10-10",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-10-04"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#9be9a8",
+          "contributionCount": 3,
+          "date": "2026-10-11",
+          "weekday": 0
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 33,
+          "date": "2026-10-12",
+          "weekday": 1
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 2,
+          "date": "2026-10-13",
+          "weekday": 2
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 15,
+          "date": "2026-10-14",
+          "weekday": 3
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 84,
+          "date": "2026-10-15",
+          "weekday": 4
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 17,
+          "date": "2026-10-16",
+          "weekday": 5
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 19,
+          "date": "2026-10-17",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-10-11"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#9be9a8",
+          "contributionCount": 18,
+          "date": "2026-10-18",
+          "weekday": 0
+        },
+        {
+          "color": "#216e39",
+          "contributionCount": 43,
+          "date": "2026-10-19",
+          "weekday": 1
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 10,
+          "date": "2026-10-20",
+          "weekday": 2
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 1,
+          "date": "2026-10-21",
+          "weekday": 3
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 52,
+          "date": "2026-10-22",
+          "weekday": 4
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 57,
+          "date": "2026-10-23",
+          "weekday": 5
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 21,
+          "date": "2026-10-24",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-10-18"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#9be9a8",
+          "contributionCount": 3,
+          "date": "2026-10-25",
+          "weekday": 0
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 15,
+          "date": "2026-10-26",
+          "weekday": 1
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 32,
+          "date": "2026-10-27",
+          "weekday": 2
+        },
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-10-28",
+          "weekday": 3
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 22,
+          "date": "2026-10-29",
+          "weekday": 4
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 11,
+          "date": "2026-10-30",
+          "weekday": 5
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 9,
+          "date": "2026-10-31",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-10-25"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#9be9a8",
+          "contributionCount": 2,
+          "date": "2026-11-01",
+          "weekday": 0
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 27,
+          "date": "2026-11-02",
+          "weekday": 1
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 36,
+          "date": "2026-11-03",
+          "weekday": 2
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 24,
+          "date": "2026-11-04",
+          "weekday": 3
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 20,
+          "date": "2026-11-05",
+          "weekday": 4
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 29,
+          "date": "2026-11-06",
+          "weekday": 5
+        },
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-11-07",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-11-01"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-11-08",
+          "weekday": 0
+        },
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-11-09",
+          "weekday": 1
+        },
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-11-10",
+          "weekday": 2
+        },
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-11-11",
+          "weekday": 3
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 16,
+          "date": "2026-11-12",
+          "weekday": 4
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 55,
+          "date": "2026-11-13",
+          "weekday": 5
+        },
+        {
+          "color": "#216e39",
+          "contributionCount": 0,
+          "date": "2026-11-14",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-11-08"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-11-15",
+          "weekday": 0
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 14,
+          "date": "2026-11-16",
+          "weekday": 1
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 1,
+          "date": "2026-11-17",
+          "weekday": 2
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 11,
+          "date": "2026-11-18",
+          "weekday": 3
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 18,
+          "date": "2026-11-19",
+          "weekday": 4
+        },
+        {
+          "color": "#216e39",
+          "contributionCount": 56,
+          "date": "2026-11-20",
+          "weekday": 5
+        },
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-11-21",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-11-15"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-11-22",
+          "weekday": 0
+        },
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-11-23",
+          "weekday": 1
+        },
+        {
+          "color": "#216e39",
+          "contributionCount": 41,
+          "date": "2026-11-24",
+          "weekday": 2
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 15,
+          "date": "2026-11-25",
+          "weekday": 3
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 26,
+          "date": "2026-11-26",
+          "weekday": 4
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 1,
+          "date": "2026-11-27",
+          "weekday": 5
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 1,
+          "date": "2026-11-28",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-11-22"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-11-29",
+          "weekday": 0
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 6,
+          "date": "2026-11-30",
+          "weekday": 1
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 0,
+          "date": "2026-12-01",
+          "weekday": 2
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 7,
+          "date": "2026-12-02",
+          "weekday": 3
+        },
+        {
+          "color": "#216e39",
+          "contributionCount": 3,
+          "date": "2026-12-03",
+          "weekday": 4
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 0,
+          "date": "2026-12-04",
+          "weekday": 5
+        },
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-12-05",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-11-29"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#9be9a8",
+          "contributionCount": 0,
+          "date": "2026-12-06",
+          "weekday": 0
+        },
+        {
+          "color": "#216e39",
+          "contributionCount": 7,
+          "date": "2026-12-07",
+          "weekday": 1
+        },
+        {
+          "color": "#216e39",
+          "contributionCount": 13,
+          "date": "2026-12-08",
+          "weekday": 2
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 27,
+          "date": "2026-12-09",
+          "weekday": 3
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 25,
+          "date": "2026-12-10",
+          "weekday": 4
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 2,
+          "date": "2026-12-11",
+          "weekday": 5
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 0,
+          "date": "2026-12-12",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-12-06"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#9be9a8",
+          "contributionCount": 0,
+          "date": "2026-12-13",
+          "weekday": 0
+        },
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-12-14",
+          "weekday": 1
+        },
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-12-15",
+          "weekday": 2
+        },
+        {
+          "color": "#40c463",
+          "contributionCount": 23,
+          "date": "2026-12-16",
+          "weekday": 3
+        },
+        {
+          "color": "#216e39",
+          "contributionCount": 57,
+          "date": "2026-12-17",
+          "weekday": 4
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 50,
+          "date": "2026-12-18",
+          "weekday": 5
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 0,
+          "date": "2026-12-19",
+          "weekday": 6
+        }
+      ],
+      "firstDay": "2026-12-13"
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#40c463",
+          "contributionCount": 5,
+          "date": "2026-12-20",
+          "weekday": 0
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 0,
+          "date": "2026-12-21",
+          "weekday": 1
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 3,
+          "date": "2026-12-22",
+          "weekday": 2
+        },
+        {
+          "color": "#30a14e",
+          "contributionCount": 0,
+          "date": "2026-12-23",
+          "weekday": 3
+        },
+        {
+          "color": "#216e39",
+          "contributionCount": 0,
+          "date": "2026-12-24",
+          "weekday": 4
+        },
+        {
+          "color": "#9be9a8",
+          "contributionCount": 0,
+          "date": "2026-12-25",
+          "weekday": 5
+        }
+      ],
+      "firstDay": "2026-12-20"
     }
   ],
   "prs": [
@@ -21807,9 +22824,9 @@
     },
     {
       "title": "Docs: Fix quickstart",
-      "url": "https://github.com/conceptadev/fvm/pull/865",
+      "url": "https://github.com/btwld/fvm/pull/865",
       "createdAt": "2025-06-07T11:47:26Z",
-      "repo": "conceptadev/fvm"
+      "repo": "btwld/fvm"
     },
     {
       "title": "Fix: CTA in copy button to be same as text itself",
@@ -22032,6 +23049,12 @@
       "url": "https://github.com/appwrite/appwrite/pull/9810",
       "createdAt": "2025-05-19T02:37:11Z",
       "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Fix: realtime chunking speed",
+      "url": "https://github.com/appwrite-labs/php-k8s/pull/1",
+      "createdAt": "2025-05-19T01:54:40Z",
+      "repo": "appwrite-labs/php-k8s"
     },
     {
       "title": "Fix: deprecated params",
@@ -22812,6 +23835,1746 @@
       "url": "https://github.com/open-runtimes/open-runtimes/pull/356",
       "createdAt": "2025-01-03T15:01:43Z",
       "repo": "open-runtimes/open-runtimes"
+    },
+    {
+      "title": "AI: tokens and cache in overview and usage, generations table like requests",
+      "url": "https://github.com/appwrite/appwrite/pull/17546",
+      "createdAt": "2026-12-20T00:47:36Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "AI: Connect snippets that work as copied",
+      "url": "https://github.com/appwrite/appwrite/pull/17520",
+      "createdAt": "2026-12-18T20:12:40Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat: SDK update for version 27.0.0",
+      "url": "https://github.com/appwrite/sdk-for-console/pull/139",
+      "createdAt": "2026-12-18T19:07:44Z",
+      "repo": "appwrite/sdk-for-console"
+    },
+    {
+      "title": "AI: models and their types from the API",
+      "url": "https://github.com/appwrite/appwrite/pull/17507",
+      "createdAt": "2026-12-18T15:02:13Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): delete a user's password, sessions or MFA and set email verification from Admin",
+      "url": "https://github.com/appwrite/appwrite/pull/17481",
+      "createdAt": "2026-12-18T11:23:22Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "AI: overview tab, generations fixes and polish",
+      "url": "https://github.com/appwrite/appwrite/pull/17477",
+      "createdAt": "2026-12-18T10:39:21Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(console): AI tabs follow the member's scopes, and a failed plan lookup isn't an upgrade prompt",
+      "url": "https://github.com/appwrite/appwrite/pull/17454",
+      "createdAt": "2026-12-17T22:37:20Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat: SDK update for version 26.1.0",
+      "url": "https://github.com/appwrite/sdk-for-console/pull/138",
+      "createdAt": "2026-12-17T21:01:03Z",
+      "repo": "appwrite/sdk-for-console"
+    },
+    {
+      "title": "chore(deps): bump sdk-generator to 5.26.1",
+      "url": "https://github.com/appwrite/appwrite/pull/17450",
+      "createdAt": "2026-12-17T18:41:32Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(auth): name the function or site an ephemeral key was minted for",
+      "url": "https://github.com/appwrite/appwrite/pull/17448",
+      "createdAt": "2026-12-17T18:36:08Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(web): let TypeScript call return() on a stream",
+      "url": "https://github.com/appwrite/sdk-generator/pull/2317",
+      "createdAt": "2026-12-17T17:52:52Z",
+      "repo": "appwrite/sdk-generator"
+    },
+    {
+      "title": "feat(sdk): add the event stream content type",
+      "url": "https://github.com/appwrite/appwrite/pull/17427",
+      "createdAt": "2026-12-17T15:42:01Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): AI pages behind a feature flag",
+      "url": "https://github.com/appwrite/appwrite/pull/17312",
+      "createdAt": "2026-12-16T19:53:07Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat: support endpoints that respond with server-sent events",
+      "url": "https://github.com/appwrite/sdk-generator/pull/2315",
+      "createdAt": "2026-12-16T13:32:00Z",
+      "repo": "appwrite/sdk-generator"
+    },
+    {
+      "title": "fix(migration): create every site with its own framework",
+      "url": "https://github.com/appwrite/appwrite/pull/16959",
+      "createdAt": "2026-12-10T12:31:32Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): show QR code sign-in in Auth",
+      "url": "https://github.com/appwrite/appwrite/pull/16957",
+      "createdAt": "2026-12-10T12:00:38Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(deployments): update the latest deployment when it is deleted",
+      "url": "https://github.com/appwrite/appwrite/pull/16955",
+      "createdAt": "2026-12-10T11:30:21Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(sites): show the active deployment's screenshot on the site",
+      "url": "https://github.com/appwrite/appwrite/pull/16954",
+      "createdAt": "2026-12-10T11:27:57Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(account): don't copy the caller's attributes into a new anonymous account",
+      "url": "https://github.com/appwrite/appwrite/pull/16886",
+      "createdAt": "2026-12-09T10:26:12Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix: support node-appwrite 33",
+      "url": "https://github.com/appwrite/sdk-for-react/pull/17",
+      "createdAt": "2026-12-09T10:06:49Z",
+      "repo": "appwrite/sdk-for-react"
+    },
+    {
+      "title": "docs(self-hosting): use the project-prefixed volume names in backups",
+      "url": "https://github.com/appwrite/appwrite/pull/16883",
+      "createdAt": "2026-12-09T09:42:17Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(oauth2): send Etsy and WordPress scopes as one space-separated value",
+      "url": "https://github.com/appwrite/appwrite/pull/16882",
+      "createdAt": "2026-12-09T09:32:38Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat: swipe Quick Access cards away or down, and drag from the image",
+      "url": "https://github.com/lzhgus/Capso/pull/436",
+      "createdAt": "2026-12-08T11:34:45Z",
+      "repo": "lzhgus/Capso"
+    },
+    {
+      "title": "fix(clickhouse): filter and sort Nullable store columns on NULL",
+      "url": "https://github.com/appwrite/appwrite/pull/16808",
+      "createdAt": "2026-12-08T10:54:47Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(console): filter AI usage on the aiModels resource type",
+      "url": "https://github.com/appwrite/appwrite/pull/16805",
+      "createdAt": "2026-12-08T09:53:17Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(account): QR code sign-in",
+      "url": "https://github.com/appwrite/appwrite/pull/16770",
+      "createdAt": "2026-12-08T00:22:31Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "refactor: extract a reusable ClickHouse snapshot store from the execution store",
+      "url": "https://github.com/appwrite/appwrite/pull/16725",
+      "createdAt": "2026-12-07T12:49:33Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): warn about short custom webhook secrets",
+      "url": "https://github.com/appwrite/appwrite/pull/16506",
+      "createdAt": "2026-12-03T11:36:51Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat: SHA-384, SHA-512 and SHA3-512 webhook signatures",
+      "url": "https://github.com/appwrite/appwrite/pull/16505",
+      "createdAt": "2026-12-03T10:45:46Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): AI usage on the project Usage page",
+      "url": "https://github.com/appwrite/appwrite/pull/16469",
+      "createdAt": "2026-12-02T17:31:05Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(console): give the AI scope category its own icon",
+      "url": "https://github.com/appwrite/appwrite/pull/16463",
+      "createdAt": "2026-12-02T15:10:59Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "chore(auth): move LDAP sign-in to Appwrite Cloud",
+      "url": "https://github.com/appwrite/appwrite/pull/16305",
+      "createdAt": "2026-11-30T10:21:03Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): app sign-in snippets and Copy prompt for in-project SSO",
+      "url": "https://github.com/appwrite/appwrite/pull/16170",
+      "createdAt": "2026-11-26T18:55:29Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): move Git installation reuse and alert CTAs to the debug menu",
+      "url": "https://github.com/appwrite/appwrite/pull/16150",
+      "createdAt": "2026-11-26T13:25:28Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(account): OAuth2 token sessions keep the identity that signed in, and flows learn who did",
+      "url": "https://github.com/appwrite/appwrite/pull/16145",
+      "createdAt": "2026-11-26T13:01:37Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): make project environments generally available",
+      "url": "https://github.com/appwrite/appwrite/pull/16131",
+      "createdAt": "2026-11-26T11:24:09Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "test(console): fix the mocked E2E lane (stale specs, 15-minute limit)",
+      "url": "https://github.com/appwrite/appwrite/pull/16124",
+      "createdAt": "2026-11-26T10:19:05Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(console): SSO sign-in follow-ups (order, redirect notice, shared URL)",
+      "url": "https://github.com/appwrite/appwrite/pull/16120",
+      "createdAt": "2026-11-26T09:24:32Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "refactor(account): one place for an OAuth2 flow's callback URL and provider",
+      "url": "https://github.com/appwrite/appwrite/pull/16011",
+      "createdAt": "2026-11-24T14:29:20Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(javascript): publish the request being served for bundled libraries",
+      "url": "https://github.com/open-runtimes/open-runtimes/pull/640",
+      "createdAt": "2026-11-24T11:13:32Z",
+      "repo": "open-runtimes/open-runtimes"
+    },
+    {
+      "title": "docs(auth): document forwarding the end user's IP address and user agent",
+      "url": "https://github.com/appwrite/appwrite/pull/16000",
+      "createdAt": "2026-11-24T11:13:08Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(node): add setRequest to forward the end user of an incoming request",
+      "url": "https://github.com/appwrite/sdk-generator/pull/2249",
+      "createdAt": "2026-11-24T11:12:25Z",
+      "repo": "appwrite/sdk-generator"
+    },
+    {
+      "title": "feat(auth): record the forwarded client IP on sessions and tokens",
+      "url": "https://github.com/appwrite/appwrite/pull/15997",
+      "createdAt": "2026-11-24T11:11:42Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(console): single sign-on problems from review and QA (stacked on #15795)",
+      "url": "https://github.com/appwrite/appwrite/pull/15885",
+      "createdAt": "2026-11-20T20:48:07Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): make the Origin Git provider generally available",
+      "url": "https://github.com/appwrite/appwrite/pull/15880",
+      "createdAt": "2026-11-20T14:53:16Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(vcs): align the deployment comment with the code review comment",
+      "url": "https://github.com/appwrite/appwrite/pull/15873",
+      "createdAt": "2026-11-20T12:22:44Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): create Bird email as a Bird email provider",
+      "url": "https://github.com/appwrite/appwrite/pull/15866",
+      "createdAt": "2026-11-20T10:54:07Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(messaging): add Bird email provider",
+      "url": "https://github.com/appwrite/appwrite/pull/15865",
+      "createdAt": "2026-11-20T10:36:07Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(account): drop the stray colon from OAuth2 callback URLs",
+      "url": "https://github.com/appwrite/appwrite/pull/15837",
+      "createdAt": "2026-11-19T12:40:16Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(account): add link to the OAuth2 session and token flows",
+      "url": "https://github.com/appwrite/appwrite/pull/15835",
+      "createdAt": "2026-11-19T11:56:48Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): one-click Bird setup for SMTP and messaging",
+      "url": "https://github.com/appwrite/appwrite/pull/15826",
+      "createdAt": "2026-11-19T10:31:23Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat: add Bird OAuth2, SMS and email providers",
+      "url": "https://github.com/appwrite/appwrite/pull/15823",
+      "createdAt": "2026-11-19T10:15:03Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): show plans without environments what they are",
+      "url": "https://github.com/appwrite/appwrite/pull/15780",
+      "createdAt": "2026-11-18T10:46:43Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(console): keep the add-account sign-in form open again",
+      "url": "https://github.com/appwrite/appwrite/pull/15678",
+      "createdAt": "2026-11-16T14:52:19Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(console): lay Git provider controls out for any number of providers",
+      "url": "https://github.com/appwrite/appwrite/pull/15673",
+      "createdAt": "2026-11-16T13:41:35Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): make identity servers generally available with a side navigation",
+      "url": "https://github.com/appwrite/appwrite/pull/15669",
+      "createdAt": "2026-11-16T13:25:20Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Feat LDAP authentication",
+      "url": "https://github.com/appwrite/appwrite/pull/15594",
+      "createdAt": "2026-11-13T11:50:09Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix: project environment builds, copies and Console settings; show environments as a Pro beta",
+      "url": "https://github.com/appwrite/appwrite/pull/15591",
+      "createdAt": "2026-11-13T11:22:49Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(vcs): make Origin a Console experiment and port Entire's delivery fixes",
+      "url": "https://github.com/appwrite/appwrite/pull/15590",
+      "createdAt": "2026-11-13T10:44:53Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(cache): stop sending no-store next to the cache policy on cache misses",
+      "url": "https://github.com/appwrite/appwrite/pull/15553",
+      "createdAt": "2026-11-12T14:29:38Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): make project transfers generally available",
+      "url": "https://github.com/appwrite/appwrite/pull/15528",
+      "createdAt": "2026-11-12T10:40:58Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): add force password reset to auth security actions",
+      "url": "https://github.com/appwrite/appwrite/pull/15526",
+      "createdAt": "2026-11-12T10:20:35Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(project): force a password reset for every user",
+      "url": "https://github.com/appwrite/appwrite/pull/15525",
+      "createdAt": "2026-11-12T10:11:16Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(console): accept number-like values in links built outside the Console",
+      "url": "https://github.com/appwrite/appwrite/pull/15390",
+      "createdAt": "2026-11-06T20:27:39Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(account): stop devices listing sessions that were deleted elsewhere",
+      "url": "https://github.com/appwrite/appwrite/pull/15389",
+      "createdAt": "2026-11-06T20:27:05Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(console): open sign-in from the account switcher's add-account link",
+      "url": "https://github.com/appwrite/appwrite/pull/15385",
+      "createdAt": "2026-11-06T18:35:02Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(account): account switching clients",
+      "url": "https://github.com/appwrite/appwrite/pull/15345",
+      "createdAt": "2026-11-05T13:46:01Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(go,rust): expose the underlying request as context.req.raw",
+      "url": "https://github.com/open-runtimes/open-runtimes/pull/604",
+      "createdAt": "2026-11-04T16:37:51Z",
+      "repo": "open-runtimes/open-runtimes"
+    },
+    {
+      "title": "feat(python,dart): accept a native framework response as the function result",
+      "url": "https://github.com/open-runtimes/open-runtimes/pull/603",
+      "createdAt": "2026-11-04T16:25:22Z",
+      "repo": "open-runtimes/open-runtimes"
+    },
+    {
+      "title": "feat: expose the underlying *http.Request as ContextRequest.Raw",
+      "url": "https://github.com/open-runtimes/types-for-go/pull/14",
+      "createdAt": "2026-11-04T15:06:01Z",
+      "repo": "open-runtimes/types-for-go"
+    },
+    {
+      "title": "feat: expose the underlying http::Request as ContextRequest.raw",
+      "url": "https://github.com/open-runtimes/types-for-rust/pull/2",
+      "createdAt": "2026-11-04T15:05:55Z",
+      "repo": "open-runtimes/types-for-rust"
+    },
+    {
+      "title": "feat: expose the underlying request as context.req.raw in every runtime",
+      "url": "https://github.com/open-runtimes/open-runtimes/pull/602",
+      "createdAt": "2026-11-04T12:14:58Z",
+      "repo": "open-runtimes/open-runtimes"
+    },
+    {
+      "title": "feat(javascript): expose the native Request as context.req.raw",
+      "url": "https://github.com/open-runtimes/open-runtimes/pull/601",
+      "createdAt": "2026-11-04T10:39:48Z",
+      "repo": "open-runtimes/open-runtimes"
+    },
+    {
+      "title": "feat(javascript): accept native Response objects from functions",
+      "url": "https://github.com/open-runtimes/open-runtimes/pull/598",
+      "createdAt": "2026-11-03T20:52:05Z",
+      "repo": "open-runtimes/open-runtimes"
+    },
+    {
+      "title": "chore(deps): update appwrite/sdk-generator to 5.15.0",
+      "url": "https://github.com/appwrite/appwrite/pull/15258",
+      "createdAt": "2026-11-03T14:39:54Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "docs: reasons and project environments in SDKs, the CLI and the MCP server",
+      "url": "https://github.com/appwrite/appwrite/pull/15255",
+      "createdAt": "2026-11-03T13:57:00Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(cli): record a reason and act in project environments",
+      "url": "https://github.com/appwrite/sdk-generator/pull/2192",
+      "createdAt": "2026-11-03T13:54:23Z",
+      "repo": "appwrite/sdk-generator"
+    },
+    {
+      "title": "feat: record a reason on writes and act in project environments",
+      "url": "https://github.com/appwrite/mcp/pull/165",
+      "createdAt": "2026-11-03T13:52:12Z",
+      "repo": "appwrite/mcp"
+    },
+    {
+      "title": "feat: send the project environment on realtime connections",
+      "url": "https://github.com/appwrite/sdk-generator/pull/2191",
+      "createdAt": "2026-11-03T13:52:05Z",
+      "repo": "appwrite/sdk-generator"
+    },
+    {
+      "title": "Clear pending recovery tokens when the password changes",
+      "url": "https://github.com/appwrite/appwrite/pull/15243",
+      "createdAt": "2026-11-03T11:24:15Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "test(alerts): stop asserting the reason line the alert email dropped",
+      "url": "https://github.com/appwrite/appwrite/pull/15205",
+      "createdAt": "2026-11-02T16:00:09Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): move or hand off domains from one transfer card",
+      "url": "https://github.com/appwrite/appwrite/pull/15193",
+      "createdAt": "2026-11-02T13:54:41Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat: record why a request was made with X-Appwrite-Reason",
+      "url": "https://github.com/appwrite/appwrite/pull/15191",
+      "createdAt": "2026-11-02T13:32:39Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): work inside a project environment by header",
+      "url": "https://github.com/appwrite/appwrite/pull/15185",
+      "createdAt": "2026-11-02T11:45:25Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(console): tidy the switcher, sidebar and header inside project environments",
+      "url": "https://github.com/appwrite/appwrite/pull/15184",
+      "createdAt": "2026-11-02T11:43:33Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): reorder, colors, banner and a creation wizard for project environments",
+      "url": "https://github.com/appwrite/appwrite/pull/15127",
+      "createdAt": "2026-10-30T13:36:42Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(project): add project preferences",
+      "url": "https://github.com/appwrite/appwrite/pull/15120",
+      "createdAt": "2026-10-30T11:29:43Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "test(e2e): accept an edition's own database factory in register helpers",
+      "url": "https://github.com/appwrite/appwrite/pull/15099",
+      "createdAt": "2026-10-29T16:45:32Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat: add OTP-Token header to OTP emails",
+      "url": "https://github.com/appwrite/appwrite/pull/15096",
+      "createdAt": "2026-10-29T13:21:20Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(console): show a repository its installation no longer reaches, and correct Git copy",
+      "url": "https://github.com/appwrite/appwrite/pull/15043",
+      "createdAt": "2026-10-27T20:21:34Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(vcs): follow an Entire repository to the installation that pushes it",
+      "url": "https://github.com/appwrite/appwrite/pull/15042",
+      "createdAt": "2026-10-27T20:21:31Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(migration): key tables and their children by their parents' IDs in the transfer cache",
+      "url": "https://github.com/appwrite/appwrite/pull/15039",
+      "createdAt": "2026-10-27T17:34:37Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): create an environment as a copy of its project",
+      "url": "https://github.com/appwrite/appwrite/pull/15019",
+      "createdAt": "2026-10-27T15:18:55Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(vcs): create Entire repositories on the project's home core",
+      "url": "https://github.com/appwrite/appwrite/pull/15012",
+      "createdAt": "2026-10-27T13:13:09Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(vcs): ask Entire for every permission an installation holds",
+      "url": "https://github.com/appwrite/appwrite/pull/15006",
+      "createdAt": "2026-10-27T10:46:23Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Appwrite mirror QA",
+      "url": "https://github.com/Meldiron/carden/pull/1",
+      "createdAt": "2026-10-27T10:29:49Z",
+      "repo": "Meldiron/carden"
+    },
+    {
+      "title": "feat(migration): hold an Appwrite export to a list of resources per type",
+      "url": "https://github.com/appwrite/appwrite/pull/14959",
+      "createdAt": "2026-10-26T14:58:22Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "chore(console): pin @appwrite.io/console 20.1.0-rc.2",
+      "url": "https://github.com/appwrite/appwrite/pull/14955",
+      "createdAt": "2026-10-26T12:20:06Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat: SDK update for version 20.1.0",
+      "url": "https://github.com/appwrite/sdk-for-console/pull/125",
+      "createdAt": "2026-10-26T11:39:44Z",
+      "repo": "appwrite/sdk-for-console"
+    },
+    {
+      "title": "fix(vcs): ask Entire for every permission an installation holds",
+      "url": "https://github.com/appwrite/appwrite/pull/14898",
+      "createdAt": "2026-10-23T16:20:55Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(console): show Entire on Git connect for everyone",
+      "url": "https://github.com/appwrite/appwrite/pull/14896",
+      "createdAt": "2026-10-23T15:14:50Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Hold keys and JWTs to their original grant",
+      "url": "https://github.com/appwrite/appwrite/pull/14888",
+      "createdAt": "2026-10-23T11:17:39Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(cdn): refuse cache paths with dot segments",
+      "url": "https://github.com/appwrite/appwrite/pull/14887",
+      "createdAt": "2026-10-23T10:24:48Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "chore: bump ExifTool image to 0.1.1",
+      "url": "https://github.com/appwrite/appwrite/pull/14886",
+      "createdAt": "2026-10-23T10:02:12Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(vcs): report deployments and create repositories on Entire; fix token minting, checks and path triggers",
+      "url": "https://github.com/appwrite/appwrite/pull/14883",
+      "createdAt": "2026-10-23T08:43:06Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Keep spec text and caller input as data in generated SDKs",
+      "url": "https://github.com/appwrite/sdk-generator/pull/2131",
+      "createdAt": "2026-10-22T22:46:03Z",
+      "repo": "appwrite/sdk-generator"
+    },
+    {
+      "title": "Keep Console navigation, proxies and documents on their own origin",
+      "url": "https://github.com/appwrite/appwrite/pull/14861",
+      "createdAt": "2026-10-22T22:29:35Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Keep artifacts in the job workspace and require a key on the Docker backend",
+      "url": "https://github.com/open-runtimes/orchestrator/pull/117",
+      "createdAt": "2026-10-22T22:22:56Z",
+      "repo": "open-runtimes/orchestrator"
+    },
+    {
+      "title": "Keep secrets and personal data out of logs, spans and realtime events",
+      "url": "https://github.com/appwrite/appwrite/pull/14859",
+      "createdAt": "2026-10-22T21:16:21Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Platform hardening: storage downloads, keys, legacy formats, auth",
+      "url": "https://github.com/appwrite/appwrite/pull/14810",
+      "createdAt": "2026-10-22T14:54:54Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "chore: October 2026 security patch bumps",
+      "url": "https://github.com/open-runtimes/open-runtimes/pull/583",
+      "createdAt": "2026-10-22T13:36:41Z",
+      "repo": "open-runtimes/open-runtimes"
+    },
+    {
+      "title": "Compute hardening: build host, jobs API, previews, scopes",
+      "url": "https://github.com/appwrite/appwrite/pull/14760",
+      "createdAt": "2026-10-22T09:28:53Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(vcs): stop looking a push's trail up on Entire",
+      "url": "https://github.com/appwrite/appwrite/pull/14701",
+      "createdAt": "2026-10-20T13:25:02Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(console): accept null from nullable SDK model fields",
+      "url": "https://github.com/appwrite/appwrite/pull/14693",
+      "createdAt": "2026-10-19T20:49:56Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(vcs): refuse Origin's install state without a signing key",
+      "url": "https://github.com/appwrite/appwrite/pull/14692",
+      "createdAt": "2026-10-19T20:49:43Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(vcs): add a postprocessEvent hook to the Entire events action",
+      "url": "https://github.com/appwrite/appwrite/pull/14688",
+      "createdAt": "2026-10-19T17:06:33Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat: add the git-remote-entire helper",
+      "url": "https://github.com/appwrite/docker-base/pull/122",
+      "createdAt": "2026-10-19T13:44:43Z",
+      "repo": "appwrite/docker-base"
+    },
+    {
+      "title": "docs(sites): document the visitor IP and geo headers",
+      "url": "https://github.com/appwrite/appwrite/pull/14655",
+      "createdAt": "2026-10-19T09:22:32Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(console): show a typed domain whose TLD is outside the search list",
+      "url": "https://github.com/appwrite/appwrite/pull/14596",
+      "createdAt": "2026-10-16T10:40:32Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(vcs): add Entire as a Git provider",
+      "url": "https://github.com/appwrite/appwrite/pull/14562",
+      "createdAt": "2026-10-15T13:02:10Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat: add the description attribute to the collection schema",
+      "url": "https://github.com/appwrite/appwrite/pull/14471",
+      "createdAt": "2026-10-14T10:56:54Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat: add description to functions, sites, variables, keys, webhooks and databases",
+      "url": "https://github.com/appwrite/appwrite/pull/14355",
+      "createdAt": "2026-10-12T08:38:58Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(migration): add session geo attributes and bucket folder to V25",
+      "url": "https://github.com/appwrite/appwrite/pull/14329",
+      "createdAt": "2026-10-10T10:06:21Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(macOS): read app Info.plist without NSBundle's per-path cache",
+      "url": "https://github.com/vicinaehq/vicinae/pull/2068",
+      "createdAt": "2026-10-08T22:26:12Z",
+      "repo": "vicinaehq/vicinae"
+    },
+    {
+      "title": "chore(avatars): report photo storage through unified storage",
+      "url": "https://github.com/appwrite/appwrite/pull/14129",
+      "createdAt": "2026-10-05T09:36:47Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "chore: update Console SDK to 18.2.0",
+      "url": "https://github.com/appwrite/sdk-for-console/pull/116",
+      "createdAt": "2026-10-02T10:02:20Z",
+      "repo": "appwrite/sdk-for-console"
+    },
+    {
+      "title": "feat(avatars): store the placeholder as the photo on deletePhoto",
+      "url": "https://github.com/appwrite/appwrite/pull/14065",
+      "createdAt": "2026-10-02T08:06:05Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(avatars): expose photo update and delete in the console SDK",
+      "url": "https://github.com/appwrite/appwrite/pull/14055",
+      "createdAt": "2026-10-01T14:42:49Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "chore(deps): upgrade TanStack Start to the CVE-2026-102989 safe versions",
+      "url": "https://github.com/appwrite/arena/pull/43",
+      "createdAt": "2026-10-01T11:40:17Z",
+      "repo": "appwrite/arena"
+    },
+    {
+      "title": "chore(deps): upgrade TanStack Start to the CVE-2026-102989 safe versions",
+      "url": "https://github.com/appwrite/builtwith/pull/58",
+      "createdAt": "2026-10-01T11:33:37Z",
+      "repo": "appwrite/builtwith"
+    },
+    {
+      "title": "chore(tanstack-start): upgrade to the CVE-2026-102989 safe versions",
+      "url": "https://github.com/appwrite/templates-for-sites/pull/30",
+      "createdAt": "2026-10-01T11:20:41Z",
+      "repo": "appwrite/templates-for-sites"
+    },
+    {
+      "title": "chore(deps): upgrade TanStack Start to the CVE-2026-102989 safe versions",
+      "url": "https://github.com/appwrite/starter-for-tanstack-start/pull/2",
+      "createdAt": "2026-10-01T11:13:03Z",
+      "repo": "appwrite/starter-for-tanstack-start"
+    },
+    {
+      "title": "fix(network): reuse resolved addresses for outbound requests",
+      "url": "https://github.com/appwrite/appwrite/pull/14028",
+      "createdAt": "2026-09-30T14:15:27Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(realtime): keep impersonated connections in step with the impersonator",
+      "url": "https://github.com/appwrite/appwrite/pull/14024",
+      "createdAt": "2026-09-30T13:33:36Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(realtime): keep open connections in step with the user record",
+      "url": "https://github.com/appwrite/appwrite/pull/14021",
+      "createdAt": "2026-09-30T13:17:24Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(realtime): align origin validation with the HTTP API",
+      "url": "https://github.com/appwrite/appwrite/pull/14020",
+      "createdAt": "2026-09-30T12:26:56Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(previews): validate authorize parameters",
+      "url": "https://github.com/appwrite/appwrite/pull/14013",
+      "createdAt": "2026-09-30T11:09:31Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(account): validate OAuth2 state on the redirect callback",
+      "url": "https://github.com/appwrite/appwrite/pull/14012",
+      "createdAt": "2026-09-30T10:05:36Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(users): align session route scopes with their admin/server auth types",
+      "url": "https://github.com/appwrite/appwrite/pull/13994",
+      "createdAt": "2026-09-29T17:16:07Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(console): resolve the organization header on organization routes only",
+      "url": "https://github.com/appwrite/appwrite/pull/13993",
+      "createdAt": "2026-09-29T16:48:26Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix: resolve the current session under JWT auth",
+      "url": "https://github.com/appwrite/appwrite/pull/13972",
+      "createdAt": "2026-09-29T09:45:05Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Add Meraline to macOS open source apps",
+      "url": "https://github.com/onmyway133/awesome-swiftui/pull/54",
+      "createdAt": "2026-09-27T08:46:02Z",
+      "repo": "onmyway133/awesome-swiftui"
+    },
+    {
+      "title": "Add Meraline to Open Source › Desktop",
+      "url": "https://github.com/billmei/every-chatgpt-gui/pull/89",
+      "createdAt": "2026-09-27T08:45:58Z",
+      "repo": "billmei/every-chatgpt-gui"
+    },
+    {
+      "title": "Add Meraline to AI Tools",
+      "url": "https://github.com/jaywcjlove/awesome-mac/pull/3033",
+      "createdAt": "2026-09-27T08:45:55Z",
+      "repo": "jaywcjlove/awesome-mac"
+    },
+    {
+      "title": "feat: SDK update for version 30.0.0",
+      "url": "https://github.com/appwrite/sdk-for-node/pull/167",
+      "createdAt": "2026-09-25T13:34:03Z",
+      "repo": "appwrite/sdk-for-node"
+    },
+    {
+      "title": "feat: SDK update for version 28.1.0",
+      "url": "https://github.com/appwrite/sdk-for-web/pull/181",
+      "createdAt": "2026-09-25T10:16:43Z",
+      "repo": "appwrite/sdk-for-web"
+    },
+    {
+      "title": "feat: add prompt to project OAuth2 provider settings",
+      "url": "https://github.com/appwrite/appwrite/pull/13905",
+      "createdAt": "2026-09-25T09:08:31Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "ci: let outdated review threads not block the reviewer's approval",
+      "url": "https://github.com/utopia-php/monorepo/pull/337",
+      "createdAt": "2026-09-23T12:47:45Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "ci: fall back to the workflow token when the review app is misconfigured",
+      "url": "https://github.com/utopia-php/monorepo/pull/336",
+      "createdAt": "2026-09-23T12:27:49Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "test: OpenCodeReview smoke test (do not merge)",
+      "url": "https://github.com/utopia-php/monorepo/pull/335",
+      "createdAt": "2026-09-23T12:25:49Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "ci: approve a pull request when the reviewer has nothing left to say",
+      "url": "https://github.com/utopia-php/monorepo/pull/334",
+      "createdAt": "2026-09-23T11:48:50Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "ci: full re-review on request and auto-resolve outdated review threads",
+      "url": "https://github.com/utopia-php/monorepo/pull/333",
+      "createdAt": "2026-09-23T11:40:09Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "ci: let the review post as a GitHub App",
+      "url": "https://github.com/utopia-php/monorepo/pull/332",
+      "createdAt": "2026-09-23T11:32:33Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "ci: review pull requests with OpenCodeReview",
+      "url": "https://github.com/utopia-php/monorepo/pull/329",
+      "createdAt": "2026-09-23T09:54:38Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "Decision Tools (experiment): local Laya, Quick Assist, bulk decisions",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/113",
+      "createdAt": "2026-09-22T15:28:38Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "chore: remove dev key handling from templates",
+      "url": "https://github.com/appwrite/sdk-generator/pull/1924",
+      "createdAt": "2026-09-22T12:40:32Z",
+      "repo": "appwrite/sdk-generator"
+    },
+    {
+      "title": "chore: call the injected key an ephemeral API key",
+      "url": "https://github.com/appwrite/templates/pull/360",
+      "createdAt": "2026-09-22T12:27:54Z",
+      "repo": "appwrite/templates"
+    },
+    {
+      "title": "chore(cli): call the run key an ephemeral API key",
+      "url": "https://github.com/appwrite/sdk-generator/pull/1923",
+      "createdAt": "2026-09-22T12:27:48Z",
+      "repo": "appwrite/sdk-generator"
+    },
+    {
+      "title": "Fix password pwned policy so enabled records and users/sessions block",
+      "url": "https://github.com/appwrite/appwrite/pull/13818",
+      "createdAt": "2026-09-22T09:22:10Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(proxy): verify DNS against the zone's nameservers, not only a cached resolver",
+      "url": "https://github.com/appwrite/appwrite/pull/13806",
+      "createdAt": "2026-09-21T13:31:24Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat: send the SHA-1 hash to the Appwrite Pwned service",
+      "url": "https://github.com/appwrite/appwrite/pull/13805",
+      "createdAt": "2026-09-21T13:25:16Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "chore: upgrade utopia-php/detector to 0.2.8",
+      "url": "https://github.com/appwrite/appwrite/pull/13773",
+      "createdAt": "2026-09-19T21:47:29Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat: preinstall Jaspr CLI in Flutter runtime",
+      "url": "https://github.com/open-runtimes/open-runtimes/pull/572",
+      "createdAt": "2026-09-19T11:34:43Z",
+      "repo": "open-runtimes/open-runtimes"
+    },
+    {
+      "title": "feat: add Jaspr framework detection",
+      "url": "https://github.com/utopia-php/detector/pull/20",
+      "createdAt": "2026-09-19T10:27:23Z",
+      "repo": "utopia-php/detector"
+    },
+    {
+      "title": "fix(vcs): use the mapped status when picking the comment image extension",
+      "url": "https://github.com/appwrite/appwrite/pull/13771",
+      "createdAt": "2026-09-19T09:49:05Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(certificates): do not verify DNS again for a job the endpoint just verified",
+      "url": "https://github.com/appwrite/appwrite/pull/13765",
+      "createdAt": "2026-09-18T16:48:17Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(cdn): stop returning a renew date for Fastly certificates",
+      "url": "https://github.com/utopia-php/monorepo/pull/305",
+      "createdAt": "2026-09-18T16:21:29Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "fix(cdn): retry a failed Fastly TLS subscription with force",
+      "url": "https://github.com/utopia-php/monorepo/pull/304",
+      "createdAt": "2026-09-18T16:19:25Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "fix(cdn): move a Fastly domain to the configured service before requesting its certificate",
+      "url": "https://github.com/utopia-php/monorepo/pull/303",
+      "createdAt": "2026-09-18T15:58:48Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "chore(deps): bump utopia-php/cdn to 0.0.12",
+      "url": "https://github.com/appwrite/appwrite/pull/13760",
+      "createdAt": "2026-09-18T12:34:14Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(cdn): report blocked Fastly domain validation instead of pending",
+      "url": "https://github.com/utopia-php/monorepo/pull/300",
+      "createdAt": "2026-09-18T12:34:09Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "fix(client): keep streamed and buffered Swoole requests on separate connections",
+      "url": "https://github.com/utopia-php/monorepo/pull/299",
+      "createdAt": "2026-09-18T11:48:39Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "feat(storage): conditional reads and writes, file info, and upload listing",
+      "url": "https://github.com/utopia-php/monorepo/pull/298",
+      "createdAt": "2026-09-18T10:18:39Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "fix: pass field value on form blur/focus for Raycast useForm",
+      "url": "https://github.com/vicinaehq/vicinae/pull/1992",
+      "createdAt": "2026-09-18T08:51:24Z",
+      "repo": "vicinaehq/vicinae"
+    },
+    {
+      "title": "feat(extensions): add Month Translator inline extension",
+      "url": "https://github.com/ganeshmshetty/openclip-extensions/pull/22",
+      "createdAt": "2026-09-17T11:52:36Z",
+      "repo": "ganeshmshetty/openclip-extensions"
+    },
+    {
+      "title": "feat(semanticversion): add Semantic Version extension — bump major, minor, patch, pre-release",
+      "url": "https://github.com/ganeshmshetty/openclip-extensions/pull/18",
+      "createdAt": "2026-09-15T15:40:44Z",
+      "repo": "ganeshmshetty/openclip-extensions"
+    },
+    {
+      "title": "feat(policies): add password pwned project policy",
+      "url": "https://github.com/appwrite/appwrite/pull/13702",
+      "createdAt": "2026-09-15T10:53:32Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(account): store the ID token on the identity",
+      "url": "https://github.com/appwrite/appwrite/pull/13698",
+      "createdAt": "2026-09-15T09:05:53Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "test(account): cover real Google and Apple ID token payloads",
+      "url": "https://github.com/appwrite/appwrite/pull/13697",
+      "createdAt": "2026-09-15T08:47:31Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Settings redesign — System Settings style window: sidebar search, one page per action and extension, back/forward, no popovers",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/96",
+      "createdAt": "2026-09-12T12:32:59Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "Settings redesign 4/4 — route every destination through the sidebar, plus a Shortcuts page (Vorssaint)",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/95",
+      "createdAt": "2026-09-12T09:31:06Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "Settings redesign 3/4 — configure actions in an inspector column (Raycast)",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/94",
+      "createdAt": "2026-09-12T09:31:04Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "Settings redesign 2/4 — drill into sub-settings instead of floating them (System Settings)",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/93",
+      "createdAt": "2026-09-12T09:31:02Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "Settings redesign 1/4 — flatten nested popovers to sheets, inline pickers and an AI pane",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/92",
+      "createdAt": "2026-09-12T09:31:00Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "[CI verification only] feat: add Jaspr SSR support for Flutter runtime (#563)",
+      "url": "https://github.com/open-runtimes/open-runtimes/pull/569",
+      "createdAt": "2026-09-11T13:03:19Z",
+      "repo": "open-runtimes/open-runtimes"
+    },
+    {
+      "title": "feat(result card): refine follow-ups in place instead of closing and re-opening the card",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/89",
+      "createdAt": "2026-09-11T11:37:53Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "feat(hotkey): Instant AI — a one-line prompt whose answer replaces the selection",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/88",
+      "createdAt": "2026-09-11T10:23:39Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "feat(result card): follow-up instruction field, and an Ask… entry in AI Tools",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/87",
+      "createdAt": "2026-09-11T10:20:41Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "feat(popup): Ask AI bar button with a prompt composer and recent prompts",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/86",
+      "createdAt": "2026-09-11T10:09:30Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "feat(palette): quick AI on the selection — Ask AI, ⏎ shows the card / ⇧⏎ replaces, recents, in-place follow-up",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/85",
+      "createdAt": "2026-09-11T09:59:32Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "Add detailed scopes for organization project key management",
+      "url": "https://github.com/appwrite/appwrite/pull/13623",
+      "createdAt": "2026-09-11T09:32:50Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Move project API key management under the Organization API",
+      "url": "https://github.com/appwrite/appwrite/pull/13621",
+      "createdAt": "2026-09-11T09:08:18Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(urlquery): add Urlquery extension — reputation, scan, past scans",
+      "url": "https://github.com/ganeshmshetty/openclip-extensions/pull/9",
+      "createdAt": "2026-09-10T20:09:00Z",
+      "repo": "ganeshmshetty/openclip-extensions"
+    },
+    {
+      "title": "feat(jwt): add JWT extension — decode, inspect, check expiry, verify signature",
+      "url": "https://github.com/ganeshmshetty/openclip-extensions/pull/8",
+      "createdAt": "2026-09-10T19:44:01Z",
+      "repo": "ganeshmshetty/openclip-extensions"
+    },
+    {
+      "title": "Developer ID signing, hardened runtime, and notarization",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/82",
+      "createdAt": "2026-09-10T13:51:13Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "fix(account): keep the current session through the OAuth2 token flow",
+      "url": "https://github.com/appwrite/appwrite/pull/13602",
+      "createdAt": "2026-09-10T10:19:23Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(preferences): show the settings cog on extension commands that declare options",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/79",
+      "createdAt": "2026-09-09T16:53:55Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "feat(extensions): add Appwrite extension (Execute Function)",
+      "url": "https://github.com/ganeshmshetty/openclip-extensions/pull/7",
+      "createdAt": "2026-09-09T16:07:06Z",
+      "repo": "ganeshmshetty/openclip-extensions"
+    },
+    {
+      "title": "feat(popup): resizable result card and search palette that remember their size",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/78",
+      "createdAt": "2026-09-09T14:20:21Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "feat(proxy): bucket rules for serving storage files on custom domains",
+      "url": "https://github.com/appwrite/appwrite/pull/13569",
+      "createdAt": "2026-09-09T10:17:10Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(auth): let developers choose Resend OAuth2 scope",
+      "url": "https://github.com/appwrite/appwrite/pull/13568",
+      "createdAt": "2026-09-09T08:13:42Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "test(dns): pin zero through the wire format and the zone file",
+      "url": "https://github.com/utopia-php/monorepo/pull/233",
+      "createdAt": "2026-09-08T15:24:28Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "ci(release): attest build provenance for release artifacts",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/73",
+      "createdAt": "2026-09-08T13:42:13Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "fix(release): build universal binaries so Intel Macs can install OpenClip",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/72",
+      "createdAt": "2026-09-08T13:41:42Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "test(record): pin zero through the wire format and the zone file",
+      "url": "https://github.com/utopia-php/dns/pull/51",
+      "createdAt": "2026-09-08T13:24:20Z",
+      "repo": "utopia-php/dns"
+    },
+    {
+      "title": "Add TikTok and Kakao OAuth2 providers to the migration allow-list",
+      "url": "https://github.com/utopia-php/migration/pull/225",
+      "createdAt": "2026-09-08T11:51:31Z",
+      "repo": "utopia-php/migration"
+    },
+    {
+      "title": "feat(auth): add TikTok and Kakao OAuth2 providers",
+      "url": "https://github.com/appwrite/appwrite/pull/13526",
+      "createdAt": "2026-09-08T10:21:00Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(extensions): add Harper extension",
+      "url": "https://github.com/ganeshmshetty/openclip-extensions/pull/5",
+      "createdAt": "2026-09-07T17:46:09Z",
+      "repo": "ganeshmshetty/openclip-extensions"
+    },
+    {
+      "title": "feat: support capacitor:// as an allowed origin",
+      "url": "https://github.com/appwrite/appwrite/pull/13514",
+      "createdAt": "2026-09-07T16:45:24Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(dmg): styled installer window with HTML-rendered background",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/67",
+      "createdAt": "2026-09-07T15:57:52Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "fix(preferences): keep the Actions-tab settings editor open while the list updates",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/61",
+      "createdAt": "2026-09-06T16:25:50Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "fix(popup): trigger, placement and palette fixes + palette row shortcuts",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/59",
+      "createdAt": "2026-09-06T10:15:53Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "feat(popup): diff view, draggable and modal result card",
+      "url": "https://github.com/ganeshmshetty/openclip/pull/57",
+      "createdAt": "2026-09-06T07:37:53Z",
+      "repo": "ganeshmshetty/openclip"
+    },
+    {
+      "title": "feat(audit): carry the Origin request header into audit events",
+      "url": "https://github.com/appwrite/appwrite/pull/13489",
+      "createdAt": "2026-09-05T10:12:00Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(audit): record the Origin request header on ClickHouse audit logs",
+      "url": "https://github.com/utopia-php/monorepo/pull/210",
+      "createdAt": "2026-09-05T10:11:44Z",
+      "repo": "utopia-php/monorepo"
+    },
+    {
+      "title": "fix: honour console URL scheme in VCS commit statuses and authorize link",
+      "url": "https://github.com/appwrite/appwrite/pull/13476",
+      "createdAt": "2026-09-04T09:43:47Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Keep team total in sync with confirmed memberships",
+      "url": "https://github.com/appwrite/appwrite/pull/13464",
+      "createdAt": "2026-09-03T09:27:03Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Accept current Databases scopes on the legacy /v1/databases routes",
+      "url": "https://github.com/appwrite/appwrite/pull/13462",
+      "createdAt": "2026-09-03T08:38:43Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Serve SVG files as attachment on the view endpoint",
+      "url": "https://github.com/appwrite/appwrite/pull/13404",
+      "createdAt": "2026-08-28T11:45:37Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Add cloudflare OAuth2 provider to migration allow-list",
+      "url": "https://github.com/utopia-php/migration/pull/224",
+      "createdAt": "2026-08-27T20:07:33Z",
+      "repo": "utopia-php/migration"
+    },
+    {
+      "title": "Add _APP_OPTIONS_ABUSE_INCREASED_LIMIT_PROJECTS for increased rate limits",
+      "url": "https://github.com/appwrite/appwrite/pull/13393",
+      "createdAt": "2026-08-27T19:21:57Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Enable SVG decode via librsvg, read-only",
+      "url": "https://github.com/appwrite/docker-base/pull/95",
+      "createdAt": "2026-08-27T18:50:49Z",
+      "repo": "appwrite/docker-base"
+    },
+    {
+      "title": "Rasterize SVG files in the file preview endpoint",
+      "url": "https://github.com/appwrite/appwrite/pull/13392",
+      "createdAt": "2026-08-27T18:38:39Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Add resend OAuth2 provider to migration allow-list",
+      "url": "https://github.com/utopia-php/migration/pull/223",
+      "createdAt": "2026-08-27T16:34:18Z",
+      "repo": "utopia-php/migration"
+    },
+    {
+      "title": "Draw the fallback avatar with the heroicons user mark",
+      "url": "https://github.com/appwrite/appwrite/pull/13390",
+      "createdAt": "2026-08-27T14:40:06Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Store the OAuth2 id_token on sessions and identities",
+      "url": "https://github.com/appwrite/appwrite/pull/13386",
+      "createdAt": "2026-08-27T13:21:54Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Fix:getPhoto UX and UI",
+      "url": "https://github.com/appwrite/appwrite/pull/13383",
+      "createdAt": "2026-08-27T12:35:48Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Add Resend OAuth2 adapter",
+      "url": "https://github.com/appwrite/appwrite/pull/13366",
+      "createdAt": "2026-08-26T15:08:30Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Reapply \"feat: add oauth2 avatar support to getPhoto() method\"",
+      "url": "https://github.com/appwrite/appwrite/pull/13365",
+      "createdAt": "2026-08-26T12:20:37Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Feat: getPhoto for other users",
+      "url": "https://github.com/appwrite/appwrite/pull/13359",
+      "createdAt": "2026-08-26T10:10:04Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "refactor(functions): fetch variables fresh for scheduled executions",
+      "url": "https://github.com/appwrite/appwrite/pull/13323",
+      "createdAt": "2026-08-24T10:26:40Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(account): native OAuth2 sign-in via ID token exchange",
+      "url": "https://github.com/appwrite/appwrite/pull/13321",
+      "createdAt": "2026-08-24T09:57:32Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "cicd: declare the 1.0.0 release",
+      "url": "https://github.com/appwrite/cdn-for-astro/pull/9",
+      "createdAt": "2026-08-20T14:44:34Z",
+      "repo": "appwrite/cdn-for-astro"
+    },
+    {
+      "title": "feat: Appwrite CDN cache adapter for Astro",
+      "url": "https://github.com/appwrite/cdn-for-astro/pull/1",
+      "createdAt": "2026-08-20T10:40:24Z",
+      "repo": "appwrite/cdn-for-astro"
+    },
+    {
+      "title": "feat: add Origin (Cursor) as a git provider across the console",
+      "url": "https://github.com/appwrite/console/pull/3174",
+      "createdAt": "2026-08-19T16:03:26Z",
+      "repo": "appwrite/console"
+    },
+    {
+      "title": "chore(deps): bump @appwrite.io/console to 56957ff",
+      "url": "https://github.com/appwrite/console/pull/3173",
+      "createdAt": "2026-08-19T16:03:09Z",
+      "repo": "appwrite/console"
+    },
+    {
+      "title": "feat: own the Origin install handshake on the adapter",
+      "url": "https://github.com/utopia-php/vcs/pull/136",
+      "createdAt": "2026-08-19T13:57:14Z",
+      "repo": "utopia-php/vcs"
+    },
+    {
+      "title": "feat(artifact): clone — materialize the tree at a git ref",
+      "url": "https://github.com/open-runtimes/orchestrator/pull/70",
+      "createdAt": "2026-08-19T12:16:19Z",
+      "repo": "open-runtimes/orchestrator"
+    },
+    {
+      "title": "feat: expose the repository clone URL and its auth headers",
+      "url": "https://github.com/utopia-php/vcs/pull/135",
+      "createdAt": "2026-08-19T12:05:34Z",
+      "repo": "utopia-php/vcs"
+    },
+    {
+      "title": "feat: clone artifact",
+      "url": "https://github.com/open-runtimes/sdk-for-php/pull/12",
+      "createdAt": "2026-08-19T12:03:17Z",
+      "repo": "open-runtimes/sdk-for-php"
+    },
+    {
+      "title": "feat: VCS adapter capabilities and provider-agnostic source archives",
+      "url": "https://github.com/appwrite/appwrite/pull/13285",
+      "createdAt": "2026-08-19T11:01:54Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(test): align testRestartPolicy with the runtime's exit() contract",
+      "url": "https://github.com/open-runtimes/executor/pull/249",
+      "createdAt": "2026-08-19T10:09:40Z",
+      "repo": "open-runtimes/executor"
+    },
+    {
+      "title": "Add Hugging Face OAuth2 provider to migration allow-list",
+      "url": "https://github.com/utopia-php/migration/pull/221",
+      "createdAt": "2026-08-19T08:37:30Z",
+      "repo": "utopia-php/migration"
+    },
+    {
+      "title": "Report adapter capabilities and prove public repositories reach anonymous clients",
+      "url": "https://github.com/utopia-php/vcs/pull/134",
+      "createdAt": "2026-08-19T08:32:27Z",
+      "repo": "utopia-php/vcs"
+    },
+    {
+      "title": "feat: add Origin (Cursor) as a connectable git provider",
+      "url": "https://github.com/appwrite/console/pull/3168",
+      "createdAt": "2026-08-18T14:48:28Z",
+      "repo": "appwrite/console"
+    },
+    {
+      "title": "feat: add Origin (Cursor) adapter",
+      "url": "https://github.com/utopia-php/vcs/pull/133",
+      "createdAt": "2026-08-18T12:15:29Z",
+      "repo": "utopia-php/vcs"
+    },
+    {
+      "title": "feat(vcs): add Codebase (Cursor Origin) provider",
+      "url": "https://github.com/appwrite/appwrite/pull/13259",
+      "createdAt": "2026-08-18T08:35:25Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Fix SVG files served as text/plain on the view endpoint",
+      "url": "https://github.com/appwrite/appwrite/pull/13256",
+      "createdAt": "2026-08-17T13:44:39Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(account): make email optional for OAuth2 account linking",
+      "url": "https://github.com/appwrite/appwrite/pull/13255",
+      "createdAt": "2026-08-17T12:20:37Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Treat the status line as Cloudflare's primary purge signal",
+      "url": "https://github.com/utopia-php/cdn/pull/8",
+      "createdAt": "2026-08-17T10:42:00Z",
+      "repo": "utopia-php/cdn"
+    },
+    {
+      "title": "test(sites): expect computeScopes grants in ephemeral key scopes",
+      "url": "https://github.com/appwrite/appwrite/pull/13222",
+      "createdAt": "2026-08-14T23:05:00Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(sites): auto-generate API key with scopes for builds and SSR executions",
+      "url": "https://github.com/appwrite/appwrite/pull/13219",
+      "createdAt": "2026-08-14T12:37:56Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "feat(appwrite): add Appwrite CDN cache provider for route caching",
+      "url": "https://github.com/withastro/astro/pull/17695",
+      "createdAt": "2026-08-14T09:31:39Z",
+      "repo": "withastro/astro"
+    },
+    {
+      "title": "feat(appwrite): add Appwrite CDN cache provider",
+      "url": "https://github.com/Meldiron/astro/pull/1",
+      "createdAt": "2026-08-14T09:12:00Z",
+      "repo": "Meldiron/astro"
+    },
+    {
+      "title": "Remove the Proxy cache adapter",
+      "url": "https://github.com/utopia-php/cdn/pull/7",
+      "createdAt": "2026-08-13T18:50:03Z",
+      "repo": "utopia-php/cdn"
+    },
+    {
+      "title": "Fix Fastly domain purge, and make both cache adapters consistent",
+      "url": "https://github.com/utopia-php/cdn/pull/6",
+      "createdAt": "2026-08-13T15:50:45Z",
+      "repo": "utopia-php/cdn"
+    },
+    {
+      "title": "Expose the options that passed the filters",
+      "url": "https://github.com/utopia-php/balancer/pull/10",
+      "createdAt": "2026-08-13T15:28:43Z",
+      "repo": "utopia-php/balancer"
+    },
+    {
+      "title": "Add balancer cache adapter with typed CDN options",
+      "url": "https://github.com/utopia-php/cdn/pull/5",
+      "createdAt": "2026-08-13T14:47:30Z",
+      "repo": "utopia-php/cdn"
+    },
+    {
+      "title": "ci: run CI/CD checks",
+      "url": "https://github.com/open-runtimes/open-runtimes/pull/541",
+      "createdAt": "2026-08-13T12:54:58Z",
+      "repo": "open-runtimes/open-runtimes"
+    },
+    {
+      "title": "feat(flutter): inject Appwrite vars into flutter build via dart-defines",
+      "url": "https://github.com/open-runtimes/open-runtimes/pull/540",
+      "createdAt": "2026-08-13T11:44:13Z",
+      "repo": "open-runtimes/open-runtimes"
+    },
+    {
+      "title": "fix(project): deny key creation for key-authorized requests",
+      "url": "https://github.com/appwrite/appwrite/pull/13203",
+      "createdAt": "2026-08-13T08:53:20Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix: add PolicyMfaFactors model to policy unions",
+      "url": "https://github.com/appwrite/sdk-for-python/pull/153",
+      "createdAt": "2026-08-12T18:41:21Z",
+      "repo": "appwrite/sdk-for-python"
+    },
+    {
+      "title": "fix(account): deny JWT creation for JWT-authorized requests",
+      "url": "https://github.com/appwrite/appwrite/pull/13190",
+      "createdAt": "2026-08-12T13:06:49Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Add handler outcomes and chunk consumption",
+      "url": "https://github.com/utopia-php/feed/pull/3",
+      "createdAt": "2026-08-12T11:07:13Z",
+      "repo": "utopia-php/feed"
+    },
+    {
+      "title": "Fix compatibility with external CIMD URLs",
+      "url": "https://github.com/appwrite/console/pull/3154",
+      "createdAt": "2026-08-11T14:34:56Z",
+      "repo": "appwrite/console"
+    },
+    {
+      "title": "Fix: MFA custom challenge dx",
+      "url": "https://github.com/appwrite/appwrite/pull/13173",
+      "createdAt": "2026-08-10T11:43:24Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Respect _APP_SDK_PREVIEW in SDK exclusion logic",
+      "url": "https://github.com/appwrite/appwrite/pull/13158",
+      "createdAt": "2026-08-09T12:38:18Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(oauth2): derive emailVerification from the provider instead of assuming it",
+      "url": "https://github.com/appwrite/appwrite/pull/13150",
+      "createdAt": "2026-08-08T19:00:51Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Chore: Upgrade lib versions",
+      "url": "https://github.com/utopia-php/feed/pull/2",
+      "createdAt": "2026-08-04T14:13:23Z",
+      "repo": "utopia-php/feed"
+    },
+    {
+      "title": "test(functions): cover ownership guard when cancelling a scheduled execution",
+      "url": "https://github.com/appwrite/appwrite/pull/13082",
+      "createdAt": "2026-08-03T13:35:45Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(functions): correct the ownership check when deleting an execution",
+      "url": "https://github.com/appwrite/appwrite/pull/13081",
+      "createdAt": "2026-08-03T13:02:14Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "Feat: Improve UX by considering current session as default one",
+      "url": "https://github.com/appwrite/appwrite/pull/13080",
+      "createdAt": "2026-08-03T12:59:28Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(graphql): backport missing CORS headers fix to 1.9.x",
+      "url": "https://github.com/appwrite/appwrite/pull/13078",
+      "createdAt": "2026-08-03T11:45:28Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(functions): correct the ownership check when deleting an execution",
+      "url": "https://github.com/appwrite/appwrite/pull/13077",
+      "createdAt": "2026-08-03T11:44:06Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(users): include the user document in the prefs update event payload",
+      "url": "https://github.com/appwrite/appwrite/pull/13076",
+      "createdAt": "2026-08-03T11:38:26Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "fix(oauth2): implement PKCE S256 correctly for Etsy",
+      "url": "https://github.com/appwrite/appwrite/pull/13075",
+      "createdAt": "2026-08-03T11:06:51Z",
+      "repo": "appwrite/appwrite"
+    },
+    {
+      "title": "chore: land PRs #7-#10 on main",
+      "url": "https://github.com/utopia-php/cloudevents/pull/17",
+      "createdAt": "2026-07-31T09:59:50Z",
+      "repo": "utopia-php/cloudevents"
+    },
+    {
+      "title": "feat: validate extension attributes in the constructor",
+      "url": "https://github.com/utopia-php/cloudevents/pull/15",
+      "createdAt": "2026-07-30T10:58:53Z",
+      "repo": "utopia-php/cloudevents"
+    },
+    {
+      "title": "feat: default datacontenttype to application/json",
+      "url": "https://github.com/utopia-php/cloudevents/pull/14",
+      "createdAt": "2026-07-30T10:56:35Z",
+      "repo": "utopia-php/cloudevents"
+    },
+    {
+      "title": "feat: add now() helper for RFC 3339 timestamps",
+      "url": "https://github.com/utopia-php/cloudevents/pull/13",
+      "createdAt": "2026-07-30T10:55:04Z",
+      "repo": "utopia-php/cloudevents"
+    },
+    {
+      "title": "docs: align README with the CloudEvents v1.0 specification",
+      "url": "https://github.com/utopia-php/cloudevents/pull/12",
+      "createdAt": "2026-07-30T09:59:10Z",
+      "repo": "utopia-php/cloudevents"
+    },
+    {
+      "title": "feat: validate attribute formats in validate()",
+      "url": "https://github.com/utopia-php/cloudevents/pull/11",
+      "createdAt": "2026-07-30T09:59:00Z",
+      "repo": "utopia-php/cloudevents"
+    },
+    {
+      "title": "feat: add JSON event format support",
+      "url": "https://github.com/utopia-php/cloudevents/pull/10",
+      "createdAt": "2026-07-30T09:58:49Z",
+      "repo": "utopia-php/cloudevents"
+    },
+    {
+      "title": "feat: add extension attribute support",
+      "url": "https://github.com/utopia-php/cloudevents/pull/9",
+      "createdAt": "2026-07-30T09:58:38Z",
+      "repo": "utopia-php/cloudevents"
+    },
+    {
+      "title": "feat: add dataschema context attribute",
+      "url": "https://github.com/utopia-php/cloudevents/pull/8",
+      "createdAt": "2026-07-30T09:58:27Z",
+      "repo": "utopia-php/cloudevents"
+    },
+    {
+      "title": "fix: allow any data type and omit absent optional attributes",
+      "url": "https://github.com/utopia-php/cloudevents/pull/7",
+      "createdAt": "2026-07-30T09:58:19Z",
+      "repo": "utopia-php/cloudevents"
+    },
+    {
+      "title": "fix: enforce required attributes and make time optional",
+      "url": "https://github.com/utopia-php/cloudevents/pull/6",
+      "createdAt": "2026-07-30T09:58:08Z",
+      "repo": "utopia-php/cloudevents"
+    },
+    {
+      "title": "Feat: Initial implementation — pull-based HTTP event feeds",
+      "url": "https://github.com/utopia-php/feed/pull/1",
+      "createdAt": "2026-07-29T14:15:46Z",
+      "repo": "utopia-php/feed"
+    },
+    {
+      "title": "Feat: Cloudevents G2",
+      "url": "https://github.com/utopia-php/cloudevents/pull/5",
+      "createdAt": "2026-07-29T13:37:37Z",
+      "repo": "utopia-php/cloudevents"
+    },
+    {
+      "title": "Fix: request denied from loopback url",
+      "url": "https://github.com/appwrite/appwrite/pull/13027",
+      "createdAt": "2026-07-28T09:26:30Z",
+      "repo": "appwrite/appwrite"
     },
     {
       "title": "Feat: gitea tests",

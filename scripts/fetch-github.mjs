@@ -1,5 +1,5 @@
 import "dotenv/config";
-import { writeFileSync } from "fs";
+import { existsSync, readFileSync, writeFileSync } from "fs";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
 
@@ -58,6 +58,26 @@ async function getContributions(year) {
   return data.data.user.contributionsCollection.contributionCalendar.weeks;
 }
 
+// The calendar can include private work (anonymous counts). The site shows open source only,
+// so ask for the private share of every day and return it as { date: count }.
+async function getPrivateCounts(dates) {
+  const days = dates.map((date, i) =>
+    `d${i}: contributionsCollection(from: "${date}T00:00:00Z", to: "${date}T23:59:59Z") { restrictedContributionsCount }`
+  );
+  const response = await fetch("https://api.github.com/graphql", {
+    method: "POST",
+    body: JSON.stringify({ query: `query { user(login: "${USERNAME}") { ${days.join("\n")} } }` }),
+    headers: { Authorization: `bearer ${TOKEN}` },
+  });
+  const data = await response.json();
+  if (data.errors || !data.data?.user) {
+    throw new Error(`Private counts failed: ${JSON.stringify(data.errors ?? data)}`);
+  }
+  return Object.fromEntries(
+    dates.map((date, i) => [date, data.data.user[`d${i}`].restrictedContributionsCount])
+  );
+}
+
 // GitHub search API caps at 1000 results per query, so we fetch year by year
 async function fetchPRsForRange(from, to) {
   const prs = [];
@@ -68,7 +88,7 @@ async function fetchPRsForRange(from, to) {
     const afterClause = cursor ? `, after: "${cursor}"` : "";
     const body = {
       query: `query {
-        search(query: "author:${USERNAME} type:pr sort:created-desc created:${from}..${to}", type: ISSUE, first: 100${afterClause}) {
+        search(query: "author:${USERNAME} type:pr is:public sort:created-desc created:${from}..${to}", type: ISSUE, first: 100${afterClause}) {
           pageInfo { hasNextPage endCursor }
           nodes {
             ... on PullRequest {
@@ -168,6 +188,32 @@ async function main() {
     }
   }
   console.log(`  Total: ${allWeeks.length} unique weeks`);
+
+  // Keep public contributions only. Days older than a month before the last sync keep their stored count,
+  // because asking for every day since 2021 runs into the rate limit of GitHub.
+  console.log("Removing private contributions...");
+  const stored = {};
+  if (existsSync(OUTPUT_PATH)) {
+    const previous = JSON.parse(readFileSync(OUTPUT_PATH, "utf8"));
+    const settled = new Date(new Date(previous.fetchedAt).getTime() - 30 * 86_400_000)
+      .toISOString()
+      .split("T")[0];
+    for (const day of previous.weeks.flatMap((week) => week.contributionDays)) {
+      if (day.date < settled) stored[day.date] = day.contributionCount;
+    }
+  }
+  const toCheck = [];
+  for (const day of allWeeks.flatMap((week) => week.contributionDays)) {
+    if (day.date in stored) day.contributionCount = stored[day.date];
+    else if (day.contributionCount > 0) toCheck.push(day);
+  }
+  for (let i = 0; i < toCheck.length; i += 30) {
+    const days = toCheck.slice(i, i + 30);
+    const hidden = await getPrivateCounts(days.map((day) => day.date));
+    for (const day of days) {
+      day.contributionCount = Math.max(0, day.contributionCount - hidden[day.date]);
+    }
+  }
 
   // Fetch PRs
   console.log("Fetching pull requests...");
