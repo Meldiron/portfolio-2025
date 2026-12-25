@@ -144,7 +144,7 @@ I called the texts AI slop more than once. What works for me is to point at the 
 
 Trusting the verdicts needed its own work. The project has a set of test texts, including some that try to talk the reviewer into a pass. In the last recorded run the balanced level judged all 55 of its cases correctly. The cheaper level is weaker, so the code around it throws away a pass that claims an approval nobody gave.
 
-Ayeye is a generalized [Revizor](https://revizor.almostapps.eu), my reviewer for Czech legal documents, without the customizable tooling. That makes it simpler and easier to introduce to people. It comes with limitations, and Revizor is still the better reviewer in its field, but Ayeye is a great stepping stone for people who are learning to use AI in their everyday life or work.
+Ayeye is a generalized [Revizor](/projects/revizor), my reviewer for Czech legal documents, without the customizable tooling. That makes it simpler and easier to introduce to people. It comes with limitations, and Revizor is still the better reviewer in its field, but Ayeye is a great stepping stone for people who are learning to use AI in their everyday life or work.
 
 ## Future plans
 

@@ -40,8 +40,9 @@ const server = http.createServer(async (rq, rs) => {
     const u = decodeURIComponent(new URL(rq.url, 'http://x').pathname);
     const file = u.startsWith('/vendor/three/') ? path.join(threeDir, u.slice('/vendor/three/'.length)) : path.join(root, u);
     if (!file.startsWith(root) && !file.startsWith(threeDir)) throw new Error('outside');
+    const body = await fs.readFile(file); // before the headers, so a missing file is a 404 and not a crash
     rs.writeHead(200, { 'content-type': types[path.extname(file)] ?? 'application/octet-stream', 'cache-control': 'no-store' });
-    rs.end(await fs.readFile(file));
+    rs.end(body);
   } catch { rs.writeHead(404); rs.end(); }
 }).listen(0);
 const base = `http://127.0.0.1:${server.address().port}/tools/illustrations/studio.html`;
